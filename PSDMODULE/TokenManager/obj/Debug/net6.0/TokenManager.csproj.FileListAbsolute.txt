@@ -1,0 +1,96 @@
+D:\POSTGRES PROJECTS\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\TokenManager\bin\Debug\net6.0\TokenManager.deps.json
+D:\POSTGRES PROJECTS\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\TokenManager\bin\Debug\net6.0\TokenManager.dll
+D:\POSTGRES PROJECTS\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\TokenManager\bin\Debug\net6.0\TokenManager.pdb
+D:\POSTGRES PROJECTS\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\TokenManager\obj\Debug\net6.0\TokenManager.csproj.AssemblyReference.cache
+D:\POSTGRES PROJECTS\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\TokenManager\obj\Debug\net6.0\TokenManager.GeneratedMSBuildEditorConfig.editorconfig
+D:\POSTGRES PROJECTS\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\TokenManager\obj\Debug\net6.0\TokenManager.AssemblyInfoInputs.cache
+D:\POSTGRES PROJECTS\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\TokenManager\obj\Debug\net6.0\TokenManager.AssemblyInfo.cs
+D:\POSTGRES PROJECTS\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\TokenManager\obj\Debug\net6.0\TokenManager.csproj.CoreCompileInputs.cache
+D:\POSTGRES PROJECTS\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\TokenManager\obj\Debug\net6.0\TokenManager.dll
+D:\POSTGRES PROJECTS\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\TokenManager\obj\Debug\net6.0\refint\TokenManager.dll
+D:\POSTGRES PROJECTS\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\TokenManager\obj\Debug\net6.0\TokenManager.pdb
+D:\POSTGRES PROJECTS\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\TokenManager\obj\Debug\net6.0\ref\TokenManager.dll
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\TokenManager\bin\Debug\net6.0\TokenManager.deps.json
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\TokenManager\bin\Debug\net6.0\TokenManager.dll
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\TokenManager\bin\Debug\net6.0\TokenManager.pdb
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\TokenManager\obj\Debug\net6.0\TokenManager.csproj.AssemblyReference.cache
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\TokenManager\obj\Debug\net6.0\TokenManager.GeneratedMSBuildEditorConfig.editorconfig
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\TokenManager\obj\Debug\net6.0\TokenManager.AssemblyInfoInputs.cache
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\TokenManager\obj\Debug\net6.0\TokenManager.AssemblyInfo.cs
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\TokenManager\obj\Debug\net6.0\TokenManager.csproj.CoreCompileInputs.cache
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\TokenManager\obj\Debug\net6.0\TokenManager.dll
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\TokenManager\obj\Debug\net6.0\refint\TokenManager.dll
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\TokenManager\obj\Debug\net6.0\TokenManager.pdb
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\TokenManager\obj\Debug\net6.0\ref\TokenManager.dll
+D:\PSDUAT\maben_psd\PSDMODULE\TokenManager\bin\Debug\net6.0\TokenManager.deps.json
+D:\PSDUAT\maben_psd\PSDMODULE\TokenManager\bin\Debug\net6.0\TokenManager.dll
+D:\PSDUAT\maben_psd\PSDMODULE\TokenManager\bin\Debug\net6.0\TokenManager.pdb
+D:\PSDUAT\maben_psd\PSDMODULE\TokenManager\obj\Debug\net6.0\TokenManager.csproj.AssemblyReference.cache
+D:\PSDUAT\maben_psd\PSDMODULE\TokenManager\obj\Debug\net6.0\TokenManager.GeneratedMSBuildEditorConfig.editorconfig
+D:\PSDUAT\maben_psd\PSDMODULE\TokenManager\obj\Debug\net6.0\TokenManager.AssemblyInfoInputs.cache
+D:\PSDUAT\maben_psd\PSDMODULE\TokenManager\obj\Debug\net6.0\TokenManager.AssemblyInfo.cs
+D:\PSDUAT\maben_psd\PSDMODULE\TokenManager\obj\Debug\net6.0\TokenManager.csproj.CoreCompileInputs.cache
+D:\PSDUAT\maben_psd\PSDMODULE\TokenManager\obj\Debug\net6.0\TokenManager.dll
+D:\PSDUAT\maben_psd\PSDMODULE\TokenManager\obj\Debug\net6.0\refint\TokenManager.dll
+D:\PSDUAT\maben_psd\PSDMODULE\TokenManager\obj\Debug\net6.0\TokenManager.pdb
+D:\PSDUAT\maben_psd\PSDMODULE\TokenManager\obj\Debug\net6.0\ref\TokenManager.dll
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\TokenManager\bin\Debug\net6.0\TokenManager.deps.json
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\TokenManager\bin\Debug\net6.0\TokenManager.dll
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\TokenManager\bin\Debug\net6.0\TokenManager.pdb
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\TokenManager\obj\Debug\net6.0\TokenManager.csproj.AssemblyReference.cache
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\TokenManager\obj\Debug\net6.0\TokenManager.GeneratedMSBuildEditorConfig.editorconfig
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\TokenManager\obj\Debug\net6.0\TokenManager.AssemblyInfoInputs.cache
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\TokenManager\obj\Debug\net6.0\TokenManager.AssemblyInfo.cs
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\TokenManager\obj\Debug\net6.0\TokenManager.csproj.CoreCompileInputs.cache
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\TokenManager\obj\Debug\net6.0\TokenManager.dll
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\TokenManager\obj\Debug\net6.0\refint\TokenManager.dll
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\TokenManager\obj\Debug\net6.0\TokenManager.pdb
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\TokenManager\obj\Debug\net6.0\ref\TokenManager.dll
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\TokenManager\bin\Debug\net6.0\TokenManager.deps.json
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\TokenManager\bin\Debug\net6.0\TokenManager.dll
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\TokenManager\bin\Debug\net6.0\TokenManager.pdb
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\TokenManager\obj\Debug\net6.0\TokenManager.csproj.AssemblyReference.cache
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\TokenManager\obj\Debug\net6.0\TokenManager.GeneratedMSBuildEditorConfig.editorconfig
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\TokenManager\obj\Debug\net6.0\TokenManager.AssemblyInfoInputs.cache
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\TokenManager\obj\Debug\net6.0\TokenManager.AssemblyInfo.cs
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\TokenManager\obj\Debug\net6.0\TokenManager.csproj.CoreCompileInputs.cache
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\TokenManager\obj\Debug\net6.0\TokenManager.dll
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\TokenManager\obj\Debug\net6.0\refint\TokenManager.dll
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\TokenManager\obj\Debug\net6.0\TokenManager.pdb
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\TokenManager\obj\Debug\net6.0\ref\TokenManager.dll
+D:\CAST_PSD\maben_psd\PSDMODULE\TokenManager\bin\Debug\net6.0\TokenManager.deps.json
+D:\CAST_PSD\maben_psd\PSDMODULE\TokenManager\bin\Debug\net6.0\TokenManager.dll
+D:\CAST_PSD\maben_psd\PSDMODULE\TokenManager\bin\Debug\net6.0\TokenManager.pdb
+D:\CAST_PSD\maben_psd\PSDMODULE\TokenManager\obj\Debug\net6.0\TokenManager.csproj.AssemblyReference.cache
+D:\CAST_PSD\maben_psd\PSDMODULE\TokenManager\obj\Debug\net6.0\TokenManager.GeneratedMSBuildEditorConfig.editorconfig
+D:\CAST_PSD\maben_psd\PSDMODULE\TokenManager\obj\Debug\net6.0\TokenManager.AssemblyInfoInputs.cache
+D:\CAST_PSD\maben_psd\PSDMODULE\TokenManager\obj\Debug\net6.0\TokenManager.AssemblyInfo.cs
+D:\CAST_PSD\maben_psd\PSDMODULE\TokenManager\obj\Debug\net6.0\TokenManager.csproj.CoreCompileInputs.cache
+D:\CAST_PSD\maben_psd\PSDMODULE\TokenManager\obj\Debug\net6.0\TokenManager.dll
+D:\CAST_PSD\maben_psd\PSDMODULE\TokenManager\obj\Debug\net6.0\refint\TokenManager.dll
+D:\CAST_PSD\maben_psd\PSDMODULE\TokenManager\obj\Debug\net6.0\TokenManager.pdb
+D:\CAST_PSD\maben_psd\PSDMODULE\TokenManager\obj\Debug\net6.0\ref\TokenManager.dll
+D:\NewGit POSTGRE PROJECTS\UAT POSTGRE\PSD_UAT_POSTGRES_VAPT\maben_psd\PSDMODULE\TokenManager\bin\Debug\net6.0\TokenManager.deps.json
+D:\NewGit POSTGRE PROJECTS\UAT POSTGRE\PSD_UAT_POSTGRES_VAPT\maben_psd\PSDMODULE\TokenManager\bin\Debug\net6.0\TokenManager.dll
+D:\NewGit POSTGRE PROJECTS\UAT POSTGRE\PSD_UAT_POSTGRES_VAPT\maben_psd\PSDMODULE\TokenManager\bin\Debug\net6.0\TokenManager.pdb
+D:\NewGit POSTGRE PROJECTS\UAT POSTGRE\PSD_UAT_POSTGRES_VAPT\maben_psd\PSDMODULE\TokenManager\obj\Debug\net6.0\TokenManager.csproj.AssemblyReference.cache
+D:\NewGit POSTGRE PROJECTS\UAT POSTGRE\PSD_UAT_POSTGRES_VAPT\maben_psd\PSDMODULE\TokenManager\obj\Debug\net6.0\TokenManager.GeneratedMSBuildEditorConfig.editorconfig
+D:\NewGit POSTGRE PROJECTS\UAT POSTGRE\PSD_UAT_POSTGRES_VAPT\maben_psd\PSDMODULE\TokenManager\obj\Debug\net6.0\TokenManager.AssemblyInfoInputs.cache
+D:\NewGit POSTGRE PROJECTS\UAT POSTGRE\PSD_UAT_POSTGRES_VAPT\maben_psd\PSDMODULE\TokenManager\obj\Debug\net6.0\TokenManager.AssemblyInfo.cs
+D:\NewGit POSTGRE PROJECTS\UAT POSTGRE\PSD_UAT_POSTGRES_VAPT\maben_psd\PSDMODULE\TokenManager\obj\Debug\net6.0\TokenManager.csproj.CoreCompileInputs.cache
+D:\NewGit POSTGRE PROJECTS\UAT POSTGRE\PSD_UAT_POSTGRES_VAPT\maben_psd\PSDMODULE\TokenManager\obj\Debug\net6.0\TokenManager.dll
+D:\NewGit POSTGRE PROJECTS\UAT POSTGRE\PSD_UAT_POSTGRES_VAPT\maben_psd\PSDMODULE\TokenManager\obj\Debug\net6.0\refint\TokenManager.dll
+D:\NewGit POSTGRE PROJECTS\UAT POSTGRE\PSD_UAT_POSTGRES_VAPT\maben_psd\PSDMODULE\TokenManager\obj\Debug\net6.0\TokenManager.pdb
+D:\NewGit POSTGRE PROJECTS\UAT POSTGRE\PSD_UAT_POSTGRES_VAPT\maben_psd\PSDMODULE\TokenManager\obj\Debug\net6.0\ref\TokenManager.dll
+D:\cstpsd\maben_psd\PSDMODULE\TokenManager\bin\Debug\net6.0\TokenManager.deps.json
+D:\cstpsd\maben_psd\PSDMODULE\TokenManager\bin\Debug\net6.0\TokenManager.dll
+D:\cstpsd\maben_psd\PSDMODULE\TokenManager\bin\Debug\net6.0\TokenManager.pdb
+D:\cstpsd\maben_psd\PSDMODULE\TokenManager\obj\Debug\net6.0\TokenManager.csproj.AssemblyReference.cache
+D:\cstpsd\maben_psd\PSDMODULE\TokenManager\obj\Debug\net6.0\TokenManager.GeneratedMSBuildEditorConfig.editorconfig
+D:\cstpsd\maben_psd\PSDMODULE\TokenManager\obj\Debug\net6.0\TokenManager.AssemblyInfoInputs.cache
+D:\cstpsd\maben_psd\PSDMODULE\TokenManager\obj\Debug\net6.0\TokenManager.AssemblyInfo.cs
+D:\cstpsd\maben_psd\PSDMODULE\TokenManager\obj\Debug\net6.0\TokenManager.csproj.CoreCompileInputs.cache
+D:\cstpsd\maben_psd\PSDMODULE\TokenManager\obj\Debug\net6.0\TokenManager.dll
+D:\cstpsd\maben_psd\PSDMODULE\TokenManager\obj\Debug\net6.0\refint\TokenManager.dll
+D:\cstpsd\maben_psd\PSDMODULE\TokenManager\obj\Debug\net6.0\TokenManager.pdb
+D:\cstpsd\maben_psd\PSDMODULE\TokenManager\obj\Debug\net6.0\ref\TokenManager.dll

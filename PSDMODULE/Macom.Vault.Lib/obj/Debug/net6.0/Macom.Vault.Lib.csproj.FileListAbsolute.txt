@@ -1,0 +1,153 @@
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\Macom.Vault.Lib\bin\Debug\net6.0\Macom.Vault.Lib.exe
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\Macom.Vault.Lib\bin\Debug\net6.0\Macom.Vault.Lib.deps.json
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\Macom.Vault.Lib\bin\Debug\net6.0\Macom.Vault.Lib.runtimeconfig.json
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\Macom.Vault.Lib\bin\Debug\net6.0\Macom.Vault.Lib.dll
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\Macom.Vault.Lib\bin\Debug\net6.0\Macom.Vault.Lib.pdb
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\Macom.Vault.Lib\bin\Debug\net6.0\System.Text.Encodings.Web.dll
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\Macom.Vault.Lib\bin\Debug\net6.0\System.Text.Json.dll
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\Macom.Vault.Lib\bin\Debug\net6.0\VaultSharp.dll
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\Macom.Vault.Lib\bin\Debug\net6.0\runtimes\browser\lib\net6.0\System.Text.Encodings.Web.dll
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\Macom.Vault.Lib\obj\Debug\net6.0\Macom.Vault.Lib.csproj.AssemblyReference.cache
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\Macom.Vault.Lib\obj\Debug\net6.0\Macom.Vault.Lib.GeneratedMSBuildEditorConfig.editorconfig
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\Macom.Vault.Lib\obj\Debug\net6.0\Macom.Vault.Lib.AssemblyInfoInputs.cache
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\Macom.Vault.Lib\obj\Debug\net6.0\Macom.Vault.Lib.AssemblyInfo.cs
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\Macom.Vault.Lib\obj\Debug\net6.0\Macom.Vault.Lib.csproj.CoreCompileInputs.cache
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\Macom.Vault.Lib\obj\Debug\net6.0\Macom.Va.BFD7F86B.Up2Date
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\Macom.Vault.Lib\obj\Debug\net6.0\Macom.Vault.Lib.dll
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\Macom.Vault.Lib\obj\Debug\net6.0\refint\Macom.Vault.Lib.dll
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\Macom.Vault.Lib\obj\Debug\net6.0\Macom.Vault.Lib.pdb
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\Macom.Vault.Lib\obj\Debug\net6.0\Macom.Vault.Lib.genruntimeconfig.cache
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\Macom.Vault.Lib\obj\Debug\net6.0\ref\Macom.Vault.Lib.dll
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\Macom.Vault.Lib\bin\Debug\net6.0\Macom.Vault.Lib.exe
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\Macom.Vault.Lib\bin\Debug\net6.0\Macom.Vault.Lib.deps.json
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\Macom.Vault.Lib\bin\Debug\net6.0\Macom.Vault.Lib.runtimeconfig.json
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\Macom.Vault.Lib\bin\Debug\net6.0\Macom.Vault.Lib.dll
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\Macom.Vault.Lib\bin\Debug\net6.0\Macom.Vault.Lib.pdb
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\Macom.Vault.Lib\bin\Debug\net6.0\System.Text.Encodings.Web.dll
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\Macom.Vault.Lib\bin\Debug\net6.0\System.Text.Json.dll
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\Macom.Vault.Lib\bin\Debug\net6.0\VaultSharp.dll
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\Macom.Vault.Lib\bin\Debug\net6.0\runtimes\browser\lib\net6.0\System.Text.Encodings.Web.dll
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\Macom.Vault.Lib\obj\Debug\net6.0\Macom.Vault.Lib.csproj.AssemblyReference.cache
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\Macom.Vault.Lib\obj\Debug\net6.0\Macom.Vault.Lib.GeneratedMSBuildEditorConfig.editorconfig
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\Macom.Vault.Lib\obj\Debug\net6.0\Macom.Vault.Lib.AssemblyInfoInputs.cache
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\Macom.Vault.Lib\obj\Debug\net6.0\Macom.Vault.Lib.AssemblyInfo.cs
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\Macom.Vault.Lib\obj\Debug\net6.0\Macom.Vault.Lib.csproj.CoreCompileInputs.cache
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\Macom.Vault.Lib\obj\Debug\net6.0\Macom.Va.BFD7F86B.Up2Date
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\Macom.Vault.Lib\obj\Debug\net6.0\Macom.Vault.Lib.dll
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\Macom.Vault.Lib\obj\Debug\net6.0\refint\Macom.Vault.Lib.dll
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\Macom.Vault.Lib\obj\Debug\net6.0\Macom.Vault.Lib.pdb
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\Macom.Vault.Lib\obj\Debug\net6.0\Macom.Vault.Lib.genruntimeconfig.cache
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\Macom.Vault.Lib\obj\Debug\net6.0\ref\Macom.Vault.Lib.dll
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\Macom.Vault.Lib\bin\Debug\net6.0\Macom.Vault.Lib.exe
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\Macom.Vault.Lib\bin\Debug\net6.0\Macom.Vault.Lib.deps.json
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\Macom.Vault.Lib\bin\Debug\net6.0\Macom.Vault.Lib.runtimeconfig.json
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\Macom.Vault.Lib\bin\Debug\net6.0\Macom.Vault.Lib.dll
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\Macom.Vault.Lib\bin\Debug\net6.0\Macom.Vault.Lib.pdb
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\Macom.Vault.Lib\bin\Debug\net6.0\System.Text.Encodings.Web.dll
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\Macom.Vault.Lib\bin\Debug\net6.0\System.Text.Json.dll
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\Macom.Vault.Lib\bin\Debug\net6.0\VaultSharp.dll
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\Macom.Vault.Lib\bin\Debug\net6.0\runtimes\browser\lib\net6.0\System.Text.Encodings.Web.dll
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\Macom.Vault.Lib\obj\Debug\net6.0\Macom.Vault.Lib.csproj.AssemblyReference.cache
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\Macom.Vault.Lib\obj\Debug\net6.0\Macom.Vault.Lib.GeneratedMSBuildEditorConfig.editorconfig
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\Macom.Vault.Lib\obj\Debug\net6.0\Macom.Vault.Lib.AssemblyInfoInputs.cache
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\Macom.Vault.Lib\obj\Debug\net6.0\Macom.Vault.Lib.AssemblyInfo.cs
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\Macom.Vault.Lib\obj\Debug\net6.0\Macom.Vault.Lib.csproj.CoreCompileInputs.cache
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\Macom.Vault.Lib\obj\Debug\net6.0\Macom.Va.BFD7F86B.Up2Date
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\Macom.Vault.Lib\obj\Debug\net6.0\Macom.Vault.Lib.dll
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\Macom.Vault.Lib\obj\Debug\net6.0\refint\Macom.Vault.Lib.dll
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\Macom.Vault.Lib\obj\Debug\net6.0\Macom.Vault.Lib.pdb
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\Macom.Vault.Lib\obj\Debug\net6.0\Macom.Vault.Lib.genruntimeconfig.cache
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\Macom.Vault.Lib\obj\Debug\net6.0\ref\Macom.Vault.Lib.dll
+D:\CAST_PSD\maben_psd\PSDMODULE\Macom.Vault.Lib\bin\Debug\net6.0\Macom.Vault.Lib.exe
+D:\CAST_PSD\maben_psd\PSDMODULE\Macom.Vault.Lib\bin\Debug\net6.0\Macom.Vault.Lib.deps.json
+D:\CAST_PSD\maben_psd\PSDMODULE\Macom.Vault.Lib\bin\Debug\net6.0\Macom.Vault.Lib.runtimeconfig.json
+D:\CAST_PSD\maben_psd\PSDMODULE\Macom.Vault.Lib\bin\Debug\net6.0\Macom.Vault.Lib.dll
+D:\CAST_PSD\maben_psd\PSDMODULE\Macom.Vault.Lib\bin\Debug\net6.0\Macom.Vault.Lib.pdb
+D:\CAST_PSD\maben_psd\PSDMODULE\Macom.Vault.Lib\bin\Debug\net6.0\Microsoft.Win32.SystemEvents.dll
+D:\CAST_PSD\maben_psd\PSDMODULE\Macom.Vault.Lib\bin\Debug\net6.0\System.Configuration.ConfigurationManager.dll
+D:\CAST_PSD\maben_psd\PSDMODULE\Macom.Vault.Lib\bin\Debug\net6.0\System.Drawing.Common.dll
+D:\CAST_PSD\maben_psd\PSDMODULE\Macom.Vault.Lib\bin\Debug\net6.0\System.Security.Cryptography.ProtectedData.dll
+D:\CAST_PSD\maben_psd\PSDMODULE\Macom.Vault.Lib\bin\Debug\net6.0\System.Security.Permissions.dll
+D:\CAST_PSD\maben_psd\PSDMODULE\Macom.Vault.Lib\bin\Debug\net6.0\System.Text.Encodings.Web.dll
+D:\CAST_PSD\maben_psd\PSDMODULE\Macom.Vault.Lib\bin\Debug\net6.0\System.Text.Json.dll
+D:\CAST_PSD\maben_psd\PSDMODULE\Macom.Vault.Lib\bin\Debug\net6.0\System.Windows.Extensions.dll
+D:\CAST_PSD\maben_psd\PSDMODULE\Macom.Vault.Lib\bin\Debug\net6.0\VaultSharp.dll
+D:\CAST_PSD\maben_psd\PSDMODULE\Macom.Vault.Lib\bin\Debug\net6.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+D:\CAST_PSD\maben_psd\PSDMODULE\Macom.Vault.Lib\bin\Debug\net6.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+D:\CAST_PSD\maben_psd\PSDMODULE\Macom.Vault.Lib\bin\Debug\net6.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+D:\CAST_PSD\maben_psd\PSDMODULE\Macom.Vault.Lib\bin\Debug\net6.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+D:\CAST_PSD\maben_psd\PSDMODULE\Macom.Vault.Lib\bin\Debug\net6.0\runtimes\browser\lib\net6.0\System.Text.Encodings.Web.dll
+D:\CAST_PSD\maben_psd\PSDMODULE\Macom.Vault.Lib\bin\Debug\net6.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+D:\CAST_PSD\maben_psd\PSDMODULE\Macom.Vault.Lib\obj\Debug\net6.0\Macom.Vault.Lib.csproj.AssemblyReference.cache
+D:\CAST_PSD\maben_psd\PSDMODULE\Macom.Vault.Lib\obj\Debug\net6.0\Macom.Vault.Lib.GeneratedMSBuildEditorConfig.editorconfig
+D:\CAST_PSD\maben_psd\PSDMODULE\Macom.Vault.Lib\obj\Debug\net6.0\Macom.Vault.Lib.AssemblyInfoInputs.cache
+D:\CAST_PSD\maben_psd\PSDMODULE\Macom.Vault.Lib\obj\Debug\net6.0\Macom.Vault.Lib.AssemblyInfo.cs
+D:\CAST_PSD\maben_psd\PSDMODULE\Macom.Vault.Lib\obj\Debug\net6.0\Macom.Vault.Lib.csproj.CoreCompileInputs.cache
+D:\CAST_PSD\maben_psd\PSDMODULE\Macom.Vault.Lib\obj\Debug\net6.0\Macom.Va.BFD7F86B.Up2Date
+D:\CAST_PSD\maben_psd\PSDMODULE\Macom.Vault.Lib\obj\Debug\net6.0\Macom.Vault.Lib.dll
+D:\CAST_PSD\maben_psd\PSDMODULE\Macom.Vault.Lib\obj\Debug\net6.0\refint\Macom.Vault.Lib.dll
+D:\CAST_PSD\maben_psd\PSDMODULE\Macom.Vault.Lib\obj\Debug\net6.0\Macom.Vault.Lib.pdb
+D:\CAST_PSD\maben_psd\PSDMODULE\Macom.Vault.Lib\obj\Debug\net6.0\Macom.Vault.Lib.genruntimeconfig.cache
+D:\CAST_PSD\maben_psd\PSDMODULE\Macom.Vault.Lib\obj\Debug\net6.0\ref\Macom.Vault.Lib.dll
+D:\NewGit POSTGRE PROJECTS\UAT POSTGRE\PSD_UAT_POSTGRES_VAPT\maben_psd\PSDMODULE\Macom.Vault.Lib\bin\Debug\net6.0\Macom.Vault.Lib.exe
+D:\NewGit POSTGRE PROJECTS\UAT POSTGRE\PSD_UAT_POSTGRES_VAPT\maben_psd\PSDMODULE\Macom.Vault.Lib\bin\Debug\net6.0\Macom.Vault.Lib.deps.json
+D:\NewGit POSTGRE PROJECTS\UAT POSTGRE\PSD_UAT_POSTGRES_VAPT\maben_psd\PSDMODULE\Macom.Vault.Lib\bin\Debug\net6.0\Macom.Vault.Lib.runtimeconfig.json
+D:\NewGit POSTGRE PROJECTS\UAT POSTGRE\PSD_UAT_POSTGRES_VAPT\maben_psd\PSDMODULE\Macom.Vault.Lib\bin\Debug\net6.0\Macom.Vault.Lib.dll
+D:\NewGit POSTGRE PROJECTS\UAT POSTGRE\PSD_UAT_POSTGRES_VAPT\maben_psd\PSDMODULE\Macom.Vault.Lib\bin\Debug\net6.0\Macom.Vault.Lib.pdb
+D:\NewGit POSTGRE PROJECTS\UAT POSTGRE\PSD_UAT_POSTGRES_VAPT\maben_psd\PSDMODULE\Macom.Vault.Lib\bin\Debug\net6.0\Microsoft.Win32.SystemEvents.dll
+D:\NewGit POSTGRE PROJECTS\UAT POSTGRE\PSD_UAT_POSTGRES_VAPT\maben_psd\PSDMODULE\Macom.Vault.Lib\bin\Debug\net6.0\System.Configuration.ConfigurationManager.dll
+D:\NewGit POSTGRE PROJECTS\UAT POSTGRE\PSD_UAT_POSTGRES_VAPT\maben_psd\PSDMODULE\Macom.Vault.Lib\bin\Debug\net6.0\System.Drawing.Common.dll
+D:\NewGit POSTGRE PROJECTS\UAT POSTGRE\PSD_UAT_POSTGRES_VAPT\maben_psd\PSDMODULE\Macom.Vault.Lib\bin\Debug\net6.0\System.Security.Cryptography.ProtectedData.dll
+D:\NewGit POSTGRE PROJECTS\UAT POSTGRE\PSD_UAT_POSTGRES_VAPT\maben_psd\PSDMODULE\Macom.Vault.Lib\bin\Debug\net6.0\System.Security.Permissions.dll
+D:\NewGit POSTGRE PROJECTS\UAT POSTGRE\PSD_UAT_POSTGRES_VAPT\maben_psd\PSDMODULE\Macom.Vault.Lib\bin\Debug\net6.0\System.Text.Encodings.Web.dll
+D:\NewGit POSTGRE PROJECTS\UAT POSTGRE\PSD_UAT_POSTGRES_VAPT\maben_psd\PSDMODULE\Macom.Vault.Lib\bin\Debug\net6.0\System.Text.Json.dll
+D:\NewGit POSTGRE PROJECTS\UAT POSTGRE\PSD_UAT_POSTGRES_VAPT\maben_psd\PSDMODULE\Macom.Vault.Lib\bin\Debug\net6.0\System.Windows.Extensions.dll
+D:\NewGit POSTGRE PROJECTS\UAT POSTGRE\PSD_UAT_POSTGRES_VAPT\maben_psd\PSDMODULE\Macom.Vault.Lib\bin\Debug\net6.0\VaultSharp.dll
+D:\NewGit POSTGRE PROJECTS\UAT POSTGRE\PSD_UAT_POSTGRES_VAPT\maben_psd\PSDMODULE\Macom.Vault.Lib\bin\Debug\net6.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+D:\NewGit POSTGRE PROJECTS\UAT POSTGRE\PSD_UAT_POSTGRES_VAPT\maben_psd\PSDMODULE\Macom.Vault.Lib\bin\Debug\net6.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+D:\NewGit POSTGRE PROJECTS\UAT POSTGRE\PSD_UAT_POSTGRES_VAPT\maben_psd\PSDMODULE\Macom.Vault.Lib\bin\Debug\net6.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+D:\NewGit POSTGRE PROJECTS\UAT POSTGRE\PSD_UAT_POSTGRES_VAPT\maben_psd\PSDMODULE\Macom.Vault.Lib\bin\Debug\net6.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+D:\NewGit POSTGRE PROJECTS\UAT POSTGRE\PSD_UAT_POSTGRES_VAPT\maben_psd\PSDMODULE\Macom.Vault.Lib\bin\Debug\net6.0\runtimes\browser\lib\net6.0\System.Text.Encodings.Web.dll
+D:\NewGit POSTGRE PROJECTS\UAT POSTGRE\PSD_UAT_POSTGRES_VAPT\maben_psd\PSDMODULE\Macom.Vault.Lib\bin\Debug\net6.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+D:\NewGit POSTGRE PROJECTS\UAT POSTGRE\PSD_UAT_POSTGRES_VAPT\maben_psd\PSDMODULE\Macom.Vault.Lib\obj\Debug\net6.0\Macom.Vault.Lib.csproj.AssemblyReference.cache
+D:\NewGit POSTGRE PROJECTS\UAT POSTGRE\PSD_UAT_POSTGRES_VAPT\maben_psd\PSDMODULE\Macom.Vault.Lib\obj\Debug\net6.0\Macom.Vault.Lib.GeneratedMSBuildEditorConfig.editorconfig
+D:\NewGit POSTGRE PROJECTS\UAT POSTGRE\PSD_UAT_POSTGRES_VAPT\maben_psd\PSDMODULE\Macom.Vault.Lib\obj\Debug\net6.0\Macom.Vault.Lib.AssemblyInfoInputs.cache
+D:\NewGit POSTGRE PROJECTS\UAT POSTGRE\PSD_UAT_POSTGRES_VAPT\maben_psd\PSDMODULE\Macom.Vault.Lib\obj\Debug\net6.0\Macom.Vault.Lib.AssemblyInfo.cs
+D:\NewGit POSTGRE PROJECTS\UAT POSTGRE\PSD_UAT_POSTGRES_VAPT\maben_psd\PSDMODULE\Macom.Vault.Lib\obj\Debug\net6.0\Macom.Vault.Lib.csproj.CoreCompileInputs.cache
+D:\NewGit POSTGRE PROJECTS\UAT POSTGRE\PSD_UAT_POSTGRES_VAPT\maben_psd\PSDMODULE\Macom.Vault.Lib\obj\Debug\net6.0\Macom.Va.BFD7F86B.Up2Date
+D:\NewGit POSTGRE PROJECTS\UAT POSTGRE\PSD_UAT_POSTGRES_VAPT\maben_psd\PSDMODULE\Macom.Vault.Lib\obj\Debug\net6.0\Macom.Vault.Lib.dll
+D:\NewGit POSTGRE PROJECTS\UAT POSTGRE\PSD_UAT_POSTGRES_VAPT\maben_psd\PSDMODULE\Macom.Vault.Lib\obj\Debug\net6.0\refint\Macom.Vault.Lib.dll
+D:\NewGit POSTGRE PROJECTS\UAT POSTGRE\PSD_UAT_POSTGRES_VAPT\maben_psd\PSDMODULE\Macom.Vault.Lib\obj\Debug\net6.0\Macom.Vault.Lib.pdb
+D:\NewGit POSTGRE PROJECTS\UAT POSTGRE\PSD_UAT_POSTGRES_VAPT\maben_psd\PSDMODULE\Macom.Vault.Lib\obj\Debug\net6.0\Macom.Vault.Lib.genruntimeconfig.cache
+D:\NewGit POSTGRE PROJECTS\UAT POSTGRE\PSD_UAT_POSTGRES_VAPT\maben_psd\PSDMODULE\Macom.Vault.Lib\obj\Debug\net6.0\ref\Macom.Vault.Lib.dll
+D:\cstpsd\maben_psd\PSDMODULE\Macom.Vault.Lib\bin\Debug\net6.0\Macom.Vault.Lib.exe
+D:\cstpsd\maben_psd\PSDMODULE\Macom.Vault.Lib\bin\Debug\net6.0\Macom.Vault.Lib.deps.json
+D:\cstpsd\maben_psd\PSDMODULE\Macom.Vault.Lib\bin\Debug\net6.0\Macom.Vault.Lib.runtimeconfig.json
+D:\cstpsd\maben_psd\PSDMODULE\Macom.Vault.Lib\bin\Debug\net6.0\Macom.Vault.Lib.dll
+D:\cstpsd\maben_psd\PSDMODULE\Macom.Vault.Lib\bin\Debug\net6.0\Macom.Vault.Lib.pdb
+D:\cstpsd\maben_psd\PSDMODULE\Macom.Vault.Lib\bin\Debug\net6.0\Microsoft.Win32.SystemEvents.dll
+D:\cstpsd\maben_psd\PSDMODULE\Macom.Vault.Lib\bin\Debug\net6.0\System.Configuration.ConfigurationManager.dll
+D:\cstpsd\maben_psd\PSDMODULE\Macom.Vault.Lib\bin\Debug\net6.0\System.Drawing.Common.dll
+D:\cstpsd\maben_psd\PSDMODULE\Macom.Vault.Lib\bin\Debug\net6.0\System.Security.Cryptography.ProtectedData.dll
+D:\cstpsd\maben_psd\PSDMODULE\Macom.Vault.Lib\bin\Debug\net6.0\System.Security.Permissions.dll
+D:\cstpsd\maben_psd\PSDMODULE\Macom.Vault.Lib\bin\Debug\net6.0\System.Text.Encodings.Web.dll
+D:\cstpsd\maben_psd\PSDMODULE\Macom.Vault.Lib\bin\Debug\net6.0\System.Text.Json.dll
+D:\cstpsd\maben_psd\PSDMODULE\Macom.Vault.Lib\bin\Debug\net6.0\System.Windows.Extensions.dll
+D:\cstpsd\maben_psd\PSDMODULE\Macom.Vault.Lib\bin\Debug\net6.0\VaultSharp.dll
+D:\cstpsd\maben_psd\PSDMODULE\Macom.Vault.Lib\bin\Debug\net6.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+D:\cstpsd\maben_psd\PSDMODULE\Macom.Vault.Lib\bin\Debug\net6.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+D:\cstpsd\maben_psd\PSDMODULE\Macom.Vault.Lib\bin\Debug\net6.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+D:\cstpsd\maben_psd\PSDMODULE\Macom.Vault.Lib\bin\Debug\net6.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+D:\cstpsd\maben_psd\PSDMODULE\Macom.Vault.Lib\bin\Debug\net6.0\runtimes\browser\lib\net6.0\System.Text.Encodings.Web.dll
+D:\cstpsd\maben_psd\PSDMODULE\Macom.Vault.Lib\bin\Debug\net6.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+D:\cstpsd\maben_psd\PSDMODULE\Macom.Vault.Lib\obj\Debug\net6.0\Macom.Vault.Lib.csproj.AssemblyReference.cache
+D:\cstpsd\maben_psd\PSDMODULE\Macom.Vault.Lib\obj\Debug\net6.0\Macom.Vault.Lib.GeneratedMSBuildEditorConfig.editorconfig
+D:\cstpsd\maben_psd\PSDMODULE\Macom.Vault.Lib\obj\Debug\net6.0\Macom.Vault.Lib.AssemblyInfoInputs.cache
+D:\cstpsd\maben_psd\PSDMODULE\Macom.Vault.Lib\obj\Debug\net6.0\Macom.Vault.Lib.AssemblyInfo.cs
+D:\cstpsd\maben_psd\PSDMODULE\Macom.Vault.Lib\obj\Debug\net6.0\Macom.Vault.Lib.csproj.CoreCompileInputs.cache
+D:\cstpsd\maben_psd\PSDMODULE\Macom.Vault.Lib\obj\Debug\net6.0\Macom.Va.BFD7F86B.Up2Date
+D:\cstpsd\maben_psd\PSDMODULE\Macom.Vault.Lib\obj\Debug\net6.0\Macom.Vault.Lib.dll
+D:\cstpsd\maben_psd\PSDMODULE\Macom.Vault.Lib\obj\Debug\net6.0\refint\Macom.Vault.Lib.dll
+D:\cstpsd\maben_psd\PSDMODULE\Macom.Vault.Lib\obj\Debug\net6.0\Macom.Vault.Lib.pdb
+D:\cstpsd\maben_psd\PSDMODULE\Macom.Vault.Lib\obj\Debug\net6.0\Macom.Vault.Lib.genruntimeconfig.cache
+D:\cstpsd\maben_psd\PSDMODULE\Macom.Vault.Lib\obj\Debug\net6.0\ref\Macom.Vault.Lib.dll

@@ -1,0 +1,1221 @@
+D:\POSTGRES PROJECTS\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\App.Config
+D:\POSTGRES PROJECTS\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\appsettings.Development.json
+D:\POSTGRES PROJECTS\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\appsettings.json
+D:\POSTGRES PROJECTS\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\PSDMODULE.exe
+D:\POSTGRES PROJECTS\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Dlls\MACOM.Hosting.dll
+D:\POSTGRES PROJECTS\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\PSDModelClass\ApplicationFormReprint\psdsampleApplicationform.html
+D:\POSTGRES PROJECTS\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\PSDModelClass\VoucherPdf\settle.html
+D:\POSTGRES PROJECTS\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\PSDMODULE.dll.config
+D:\POSTGRES PROJECTS\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\PSDMODULE.deps.json
+D:\POSTGRES PROJECTS\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\PSDMODULE.runtimeconfig.json
+D:\POSTGRES PROJECTS\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\PSDMODULE.dll
+D:\POSTGRES PROJECTS\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\PSDMODULE.pdb
+D:\POSTGRES PROJECTS\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\BouncyCastle.Cryptography.dll
+D:\POSTGRES PROJECTS\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Confluent.Kafka.dll
+D:\POSTGRES PROJECTS\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Google.Api.CommonProtos.dll
+D:\POSTGRES PROJECTS\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Google.Api.Gax.dll
+D:\POSTGRES PROJECTS\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Google.Api.Gax.Grpc.dll
+D:\POSTGRES PROJECTS\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Google.Apis.dll
+D:\POSTGRES PROJECTS\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Google.Apis.Auth.dll
+D:\POSTGRES PROJECTS\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Google.Apis.Core.dll
+D:\POSTGRES PROJECTS\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Google.Cloud.Iam.V1.dll
+D:\POSTGRES PROJECTS\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Google.Cloud.PubSub.V1.dll
+D:\POSTGRES PROJECTS\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Google.Protobuf.dll
+D:\POSTGRES PROJECTS\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Grpc.Auth.dll
+D:\POSTGRES PROJECTS\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Grpc.Core.Api.dll
+D:\POSTGRES PROJECTS\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Grpc.Net.Client.dll
+D:\POSTGRES PROJECTS\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Grpc.Net.Common.dll
+D:\POSTGRES PROJECTS\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Humanizer.dll
+D:\POSTGRES PROJECTS\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\itext.barcodes.dll
+D:\POSTGRES PROJECTS\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\itext.bouncy-castle-connector.dll
+D:\POSTGRES PROJECTS\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\itext.forms.dll
+D:\POSTGRES PROJECTS\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\itext.io.dll
+D:\POSTGRES PROJECTS\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\itext.kernel.dll
+D:\POSTGRES PROJECTS\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\itext.layout.dll
+D:\POSTGRES PROJECTS\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\itext.pdfa.dll
+D:\POSTGRES PROJECTS\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\itext.pdfua.dll
+D:\POSTGRES PROJECTS\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\itext.sign.dll
+D:\POSTGRES PROJECTS\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\itext.styledxmlparser.dll
+D:\POSTGRES PROJECTS\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\itext.svg.dll
+D:\POSTGRES PROJECTS\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\itext.bouncy-castle-adapter.dll
+D:\POSTGRES PROJECTS\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\bc-fips-1.0.2.dll
+D:\POSTGRES PROJECTS\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\bcpkix-fips-1.0.2.dll
+D:\POSTGRES PROJECTS\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\itext.bouncy-castle-fips-adapter.dll
+D:\POSTGRES PROJECTS\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\itext.commons.dll
+D:\POSTGRES PROJECTS\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\itext.licensing.base.dll
+D:\POSTGRES PROJECTS\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\ICU4N.dll
+D:\POSTGRES PROJECTS\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\J2N.dll
+D:\POSTGRES PROJECTS\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\itext.typography.dll
+D:\POSTGRES PROJECTS\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\itext.html2pdf.dll
+D:\POSTGRES PROJECTS\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\System.Net.Http.Formatting.dll
+D:\POSTGRES PROJECTS\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\System.Web.Http.dll
+D:\POSTGRES PROJECTS\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.Bcl.AsyncInterfaces.dll
+D:\POSTGRES PROJECTS\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.DotNet.PlatformAbstractions.dll
+D:\POSTGRES PROJECTS\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.EntityFrameworkCore.dll
+D:\POSTGRES PROJECTS\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\POSTGRES PROJECTS\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.EntityFrameworkCore.Design.dll
+D:\POSTGRES PROJECTS\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\POSTGRES PROJECTS\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.Extensions.Caching.Memory.dll
+D:\POSTGRES PROJECTS\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.Extensions.DependencyInjection.dll
+D:\POSTGRES PROJECTS\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.Extensions.DependencyModel.dll
+D:\POSTGRES PROJECTS\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.Identity.Client.dll
+D:\POSTGRES PROJECTS\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.IdentityModel.Abstractions.dll
+D:\POSTGRES PROJECTS\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\POSTGRES PROJECTS\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.IdentityModel.Logging.dll
+D:\POSTGRES PROJECTS\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.IdentityModel.Tokens.dll
+D:\POSTGRES PROJECTS\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.OpenApi.dll
+D:\POSTGRES PROJECTS\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.TeamFoundation.DistributedTask.Common.Contracts.dll
+D:\POSTGRES PROJECTS\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\MS.TF.Pipelines.WebApi.NetStandard.dll
+D:\POSTGRES PROJECTS\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.Azure.DevOps.Comments.WebApi.dll
+D:\POSTGRES PROJECTS\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.Azure.Pipelines.WebApi.dll
+D:\POSTGRES PROJECTS\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.TeamFoundation.Build2.WebApi.dll
+D:\POSTGRES PROJECTS\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.TeamFoundation.Core.WebApi.dll
+D:\POSTGRES PROJECTS\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.TeamFoundation.Dashboards.WebApi.dll
+D:\POSTGRES PROJECTS\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.TeamFoundation.Policy.WebApi.dll
+D:\POSTGRES PROJECTS\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.TeamFoundation.SourceControl.WebApi.dll
+D:\POSTGRES PROJECTS\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.TeamFoundation.Test.WebApi.dll
+D:\POSTGRES PROJECTS\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.TeamFoundation.TestManagement.WebApi.dll
+D:\POSTGRES PROJECTS\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.TeamFoundation.Wiki.WebApi.dll
+D:\POSTGRES PROJECTS\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.TeamFoundation.Work.WebApi.dll
+D:\POSTGRES PROJECTS\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.TeamFoundation.WorkItemTracking.Process.WebApi.dll
+D:\POSTGRES PROJECTS\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.TeamFoundation.WorkItemTracking.WebApi.dll
+D:\POSTGRES PROJECTS\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.VisualStudio.Services.TestManagement.TestPlanning.WebApi.dll
+D:\POSTGRES PROJECTS\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.VisualStudio.Services.TestResults.WebApi.dll
+D:\POSTGRES PROJECTS\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.TeamFoundation.Common.dll
+D:\POSTGRES PROJECTS\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.VisualStudio.Services.Common.dll
+D:\POSTGRES PROJECTS\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.VisualStudio.Services.WebApi.dll
+D:\POSTGRES PROJECTS\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.VisualStudio.Services.Client.Interactive.dll
+D:\POSTGRES PROJECTS\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Newtonsoft.Json.dll
+D:\POSTGRES PROJECTS\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Newtonsoft.Json.Bson.dll
+D:\POSTGRES PROJECTS\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Npgsql.dll
+D:\POSTGRES PROJECTS\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Npgsql.EntityFrameworkCore.PostgreSQL.dll
+D:\POSTGRES PROJECTS\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Pipelines.Sockets.Unofficial.dll
+D:\POSTGRES PROJECTS\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\StackExchange.Redis.dll
+D:\POSTGRES PROJECTS\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Swashbuckle.AspNetCore.Swagger.dll
+D:\POSTGRES PROJECTS\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\POSTGRES PROJECTS\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+D:\POSTGRES PROJECTS\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\System.CodeDom.dll
+D:\POSTGRES PROJECTS\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\System.Configuration.ConfigurationManager.dll
+D:\POSTGRES PROJECTS\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\System.Data.SqlClient.dll
+D:\POSTGRES PROJECTS\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\System.Diagnostics.DiagnosticSource.dll
+D:\POSTGRES PROJECTS\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\System.IdentityModel.Tokens.Jwt.dll
+D:\POSTGRES PROJECTS\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\System.Management.dll
+D:\POSTGRES PROJECTS\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\System.Security.Cryptography.ProtectedData.dll
+D:\POSTGRES PROJECTS\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\System.Xml.XPath.XmlDocument.dll
+D:\POSTGRES PROJECTS\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\linux-arm64\native\librdkafka.so
+D:\POSTGRES PROJECTS\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\linux-x64\native\alpine-librdkafka.so
+D:\POSTGRES PROJECTS\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\linux-x64\native\centos8-librdkafka.so
+D:\POSTGRES PROJECTS\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\linux-x64\native\librdkafka.so
+D:\POSTGRES PROJECTS\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\osx-arm64\native\librdkafka.dylib
+D:\POSTGRES PROJECTS\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\osx-x64\native\librdkafka.dylib
+D:\POSTGRES PROJECTS\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\win-x64\native\libcrypto-3-x64.dll
+D:\POSTGRES PROJECTS\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\win-x64\native\libcurl.dll
+D:\POSTGRES PROJECTS\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\win-x64\native\librdkafka.dll
+D:\POSTGRES PROJECTS\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\win-x64\native\librdkafkacpp.dll
+D:\POSTGRES PROJECTS\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\win-x64\native\libssl-3-x64.dll
+D:\POSTGRES PROJECTS\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\win-x64\native\msvcp140.dll
+D:\POSTGRES PROJECTS\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\win-x64\native\vcruntime140.dll
+D:\POSTGRES PROJECTS\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\win-x64\native\zlib1.dll
+D:\POSTGRES PROJECTS\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\win-x64\native\zstd.dll
+D:\POSTGRES PROJECTS\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\win-x86\native\libcrypto-3.dll
+D:\POSTGRES PROJECTS\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\win-x86\native\libcurl.dll
+D:\POSTGRES PROJECTS\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\win-x86\native\librdkafka.dll
+D:\POSTGRES PROJECTS\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\win-x86\native\librdkafkacpp.dll
+D:\POSTGRES PROJECTS\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\win-x86\native\libssl-3.dll
+D:\POSTGRES PROJECTS\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\win-x86\native\msvcp140.dll
+D:\POSTGRES PROJECTS\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\win-x86\native\vcruntime140.dll
+D:\POSTGRES PROJECTS\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\win-x86\native\zlib1.dll
+D:\POSTGRES PROJECTS\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\win-x86\native\zstd.dll
+D:\POSTGRES PROJECTS\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\win-arm64\native\sni.dll
+D:\POSTGRES PROJECTS\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\win-x64\native\sni.dll
+D:\POSTGRES PROJECTS\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\win-x86\native\sni.dll
+D:\POSTGRES PROJECTS\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\unix\lib\netcoreapp2.1\System.Data.SqlClient.dll
+D:\POSTGRES PROJECTS\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\win\lib\netcoreapp2.1\System.Data.SqlClient.dll
+D:\POSTGRES PROJECTS\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\win\lib\net6.0\System.Management.dll
+D:\POSTGRES PROJECTS\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\IMPSHelper.dll
+D:\POSTGRES PROJECTS\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\MACOM.Contracts.dll
+D:\POSTGRES PROJECTS\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\MACOM.GCPPubSubClient.dll
+D:\POSTGRES PROJECTS\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\MACOM.Hosting.dll
+D:\POSTGRES PROJECTS\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\MACOM.Integrations.dll
+D:\POSTGRES PROJECTS\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\MACOM.Monitoring.dll
+D:\POSTGRES PROJECTS\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\MACOM.SDK.dll
+D:\POSTGRES PROJECTS\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\MACOM.SDK.Toolkit.dll
+D:\POSTGRES PROJECTS\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\RedisCacheDemo.dll
+D:\POSTGRES PROJECTS\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\TokenManager.dll
+D:\POSTGRES PROJECTS\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\RedisCacheDemo.pdb
+D:\POSTGRES PROJECTS\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\TokenManager.pdb
+D:\POSTGRES PROJECTS\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\obj\Debug\net6.0\PSDMODULE.csproj.AssemblyReference.cache
+D:\POSTGRES PROJECTS\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\obj\Debug\net6.0\PSDMODULE.GeneratedMSBuildEditorConfig.editorconfig
+D:\POSTGRES PROJECTS\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\obj\Debug\net6.0\PSDMODULE.AssemblyInfoInputs.cache
+D:\POSTGRES PROJECTS\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\obj\Debug\net6.0\PSDMODULE.AssemblyInfo.cs
+D:\POSTGRES PROJECTS\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\obj\Debug\net6.0\PSDMODULE.csproj.CoreCompileInputs.cache
+D:\POSTGRES PROJECTS\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\obj\Debug\net6.0\PSDMODULE.MvcApplicationPartsAssemblyInfo.cs
+D:\POSTGRES PROJECTS\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\obj\Debug\net6.0\PSDMODULE.MvcApplicationPartsAssemblyInfo.cache
+D:\POSTGRES PROJECTS\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\obj\Debug\net6.0\staticwebassets.build.json
+D:\POSTGRES PROJECTS\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\obj\Debug\net6.0\staticwebassets.development.json
+D:\POSTGRES PROJECTS\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\obj\Debug\net6.0\staticwebassets\msbuild.PSDMODULE.Microsoft.AspNetCore.StaticWebAssets.props
+D:\POSTGRES PROJECTS\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\obj\Debug\net6.0\staticwebassets\msbuild.build.PSDMODULE.props
+D:\POSTGRES PROJECTS\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\obj\Debug\net6.0\staticwebassets\msbuild.buildMultiTargeting.PSDMODULE.props
+D:\POSTGRES PROJECTS\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\obj\Debug\net6.0\staticwebassets\msbuild.buildTransitive.PSDMODULE.props
+D:\POSTGRES PROJECTS\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\obj\Debug\net6.0\staticwebassets.pack.json
+D:\POSTGRES PROJECTS\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\obj\Debug\net6.0\scopedcss\bundle\PSDMODULE.styles.css
+D:\POSTGRES PROJECTS\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\obj\Debug\net6.0\PSDMODULE.csproj.Up2Date
+D:\POSTGRES PROJECTS\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\obj\Debug\net6.0\PSDMODULE.dll
+D:\POSTGRES PROJECTS\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\obj\Debug\net6.0\refint\PSDMODULE.dll
+D:\POSTGRES PROJECTS\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\obj\Debug\net6.0\PSDMODULE.pdb
+D:\POSTGRES PROJECTS\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\obj\Debug\net6.0\PSDMODULE.genruntimeconfig.cache
+D:\POSTGRES PROJECTS\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\obj\Debug\net6.0\ref\PSDMODULE.dll
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\App.Config
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\appsettings.Development.json
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\appsettings.json
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\PSDMODULE.exe
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Dlls\MACOM.Hosting.dll
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\PSDModelClass\ApplicationFormReprint\psdsampleApplicationform.html
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\PSDModelClass\VoucherPdf\settle.html
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\PSDMODULE.dll.config
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\PSDMODULE.deps.json
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\PSDMODULE.runtimeconfig.json
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\PSDMODULE.dll
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\PSDMODULE.pdb
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\BouncyCastle.Cryptography.dll
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Confluent.Kafka.dll
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Google.Api.CommonProtos.dll
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Google.Api.Gax.dll
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Google.Api.Gax.Grpc.dll
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Google.Apis.dll
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Google.Apis.Auth.dll
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Google.Apis.Core.dll
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Google.Cloud.Iam.V1.dll
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Google.Cloud.PubSub.V1.dll
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Google.Protobuf.dll
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Grpc.Auth.dll
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Grpc.Core.Api.dll
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Grpc.Net.Client.dll
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Grpc.Net.Common.dll
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Humanizer.dll
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\itext.barcodes.dll
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\itext.bouncy-castle-connector.dll
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\itext.forms.dll
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\itext.io.dll
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\itext.kernel.dll
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\itext.layout.dll
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\itext.pdfa.dll
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\itext.pdfua.dll
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\itext.sign.dll
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\itext.styledxmlparser.dll
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\itext.svg.dll
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\itext.bouncy-castle-adapter.dll
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\bc-fips-1.0.2.dll
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\bcpkix-fips-1.0.2.dll
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\itext.bouncy-castle-fips-adapter.dll
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\itext.commons.dll
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\itext.licensing.base.dll
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\ICU4N.dll
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\J2N.dll
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\itext.typography.dll
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\itext.html2pdf.dll
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\System.Net.Http.Formatting.dll
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\System.Web.Http.dll
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.Bcl.AsyncInterfaces.dll
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.DotNet.PlatformAbstractions.dll
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.EntityFrameworkCore.dll
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.EntityFrameworkCore.Design.dll
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.Extensions.Caching.Memory.dll
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.Extensions.DependencyInjection.dll
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.Extensions.DependencyModel.dll
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.Identity.Client.dll
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.IdentityModel.Abstractions.dll
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.IdentityModel.Logging.dll
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.IdentityModel.Tokens.dll
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.OpenApi.dll
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.TeamFoundation.DistributedTask.Common.Contracts.dll
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\MS.TF.Pipelines.WebApi.NetStandard.dll
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.Azure.DevOps.Comments.WebApi.dll
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.Azure.Pipelines.WebApi.dll
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.TeamFoundation.Build2.WebApi.dll
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.TeamFoundation.Core.WebApi.dll
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.TeamFoundation.Dashboards.WebApi.dll
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.TeamFoundation.Policy.WebApi.dll
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.TeamFoundation.SourceControl.WebApi.dll
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.TeamFoundation.Test.WebApi.dll
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.TeamFoundation.TestManagement.WebApi.dll
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.TeamFoundation.Wiki.WebApi.dll
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.TeamFoundation.Work.WebApi.dll
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.TeamFoundation.WorkItemTracking.Process.WebApi.dll
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.TeamFoundation.WorkItemTracking.WebApi.dll
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.VisualStudio.Services.TestManagement.TestPlanning.WebApi.dll
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.VisualStudio.Services.TestResults.WebApi.dll
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.TeamFoundation.Common.dll
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.VisualStudio.Services.Common.dll
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.VisualStudio.Services.WebApi.dll
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.VisualStudio.Services.Client.Interactive.dll
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Newtonsoft.Json.dll
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Newtonsoft.Json.Bson.dll
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Npgsql.dll
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Npgsql.EntityFrameworkCore.PostgreSQL.dll
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Pipelines.Sockets.Unofficial.dll
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\StackExchange.Redis.dll
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Swashbuckle.AspNetCore.Swagger.dll
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\System.CodeDom.dll
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\System.Configuration.ConfigurationManager.dll
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\System.Data.SqlClient.dll
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\System.Diagnostics.DiagnosticSource.dll
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\System.IdentityModel.Tokens.Jwt.dll
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\System.Management.dll
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\System.Security.Cryptography.ProtectedData.dll
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\System.Xml.XPath.XmlDocument.dll
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\linux-arm64\native\librdkafka.so
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\linux-x64\native\alpine-librdkafka.so
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\linux-x64\native\centos8-librdkafka.so
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\linux-x64\native\librdkafka.so
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\osx-arm64\native\librdkafka.dylib
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\osx-x64\native\librdkafka.dylib
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\win-x64\native\libcrypto-3-x64.dll
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\win-x64\native\libcurl.dll
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\win-x64\native\librdkafka.dll
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\win-x64\native\librdkafkacpp.dll
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\win-x64\native\libssl-3-x64.dll
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\win-x64\native\msvcp140.dll
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\win-x64\native\vcruntime140.dll
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\win-x64\native\zlib1.dll
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\win-x64\native\zstd.dll
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\win-x86\native\libcrypto-3.dll
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\win-x86\native\libcurl.dll
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\win-x86\native\librdkafka.dll
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\win-x86\native\librdkafkacpp.dll
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\win-x86\native\libssl-3.dll
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\win-x86\native\msvcp140.dll
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\win-x86\native\vcruntime140.dll
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\win-x86\native\zlib1.dll
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\win-x86\native\zstd.dll
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\win-arm64\native\sni.dll
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\win-x64\native\sni.dll
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\win-x86\native\sni.dll
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\unix\lib\netcoreapp2.1\System.Data.SqlClient.dll
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\win\lib\netcoreapp2.1\System.Data.SqlClient.dll
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\win\lib\net6.0\System.Management.dll
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\IMPSHelper.dll
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\MACOM.Contracts.dll
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\MACOM.GCPPubSubClient.dll
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\MACOM.Hosting.dll
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\MACOM.Integrations.dll
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\MACOM.Monitoring.dll
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\MACOM.SDK.dll
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\MACOM.SDK.Toolkit.dll
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\RedisCacheDemo.dll
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\TokenManager.dll
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\RedisCacheDemo.pdb
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\TokenManager.pdb
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\PSDMODULE\obj\Debug\net6.0\PSDMODULE.csproj.AssemblyReference.cache
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\PSDMODULE\obj\Debug\net6.0\PSDMODULE.GeneratedMSBuildEditorConfig.editorconfig
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\PSDMODULE\obj\Debug\net6.0\PSDMODULE.AssemblyInfoInputs.cache
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\PSDMODULE\obj\Debug\net6.0\PSDMODULE.AssemblyInfo.cs
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\PSDMODULE\obj\Debug\net6.0\PSDMODULE.csproj.CoreCompileInputs.cache
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\PSDMODULE\obj\Debug\net6.0\PSDMODULE.MvcApplicationPartsAssemblyInfo.cs
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\PSDMODULE\obj\Debug\net6.0\PSDMODULE.MvcApplicationPartsAssemblyInfo.cache
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\PSDMODULE\obj\Debug\net6.0\staticwebassets.build.json
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\PSDMODULE\obj\Debug\net6.0\staticwebassets.development.json
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\PSDMODULE\obj\Debug\net6.0\staticwebassets\msbuild.PSDMODULE.Microsoft.AspNetCore.StaticWebAssets.props
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\PSDMODULE\obj\Debug\net6.0\staticwebassets\msbuild.build.PSDMODULE.props
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\PSDMODULE\obj\Debug\net6.0\staticwebassets\msbuild.buildMultiTargeting.PSDMODULE.props
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\PSDMODULE\obj\Debug\net6.0\staticwebassets\msbuild.buildTransitive.PSDMODULE.props
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\PSDMODULE\obj\Debug\net6.0\staticwebassets.pack.json
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\PSDMODULE\obj\Debug\net6.0\scopedcss\bundle\PSDMODULE.styles.css
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\PSDMODULE\obj\Debug\net6.0\PSDMODULE.csproj.Up2Date
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\PSDMODULE\obj\Debug\net6.0\PSDMODULE.dll
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\PSDMODULE\obj\Debug\net6.0\refint\PSDMODULE.dll
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\PSDMODULE\obj\Debug\net6.0\PSDMODULE.pdb
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\PSDMODULE\obj\Debug\net6.0\PSDMODULE.genruntimeconfig.cache
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\PSDMODULE\obj\Debug\net6.0\ref\PSDMODULE.dll
+D:\PSDUAT\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\App.Config
+D:\PSDUAT\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\appsettings.Development.json
+D:\PSDUAT\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\appsettings.json
+D:\PSDUAT\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\PSDMODULE.exe
+D:\PSDUAT\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Dlls\MACOM.Hosting.dll
+D:\PSDUAT\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\PSDModelClass\ApplicationFormReprint\psdsampleApplicationform.html
+D:\PSDUAT\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\PSDModelClass\VoucherPdf\settle.html
+D:\PSDUAT\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\PSDMODULE.dll.config
+D:\PSDUAT\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\PSDMODULE.deps.json
+D:\PSDUAT\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\PSDMODULE.runtimeconfig.json
+D:\PSDUAT\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\PSDMODULE.dll
+D:\PSDUAT\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\PSDMODULE.pdb
+D:\PSDUAT\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\BouncyCastle.Cryptography.dll
+D:\PSDUAT\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Confluent.Kafka.dll
+D:\PSDUAT\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Google.Api.CommonProtos.dll
+D:\PSDUAT\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Google.Api.Gax.dll
+D:\PSDUAT\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Google.Api.Gax.Grpc.dll
+D:\PSDUAT\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Google.Apis.dll
+D:\PSDUAT\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Google.Apis.Auth.dll
+D:\PSDUAT\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Google.Apis.Core.dll
+D:\PSDUAT\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Google.Cloud.Iam.V1.dll
+D:\PSDUAT\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Google.Cloud.PubSub.V1.dll
+D:\PSDUAT\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Google.Protobuf.dll
+D:\PSDUAT\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Grpc.Auth.dll
+D:\PSDUAT\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Grpc.Core.Api.dll
+D:\PSDUAT\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Grpc.Net.Client.dll
+D:\PSDUAT\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Grpc.Net.Common.dll
+D:\PSDUAT\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Humanizer.dll
+D:\PSDUAT\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\itext.barcodes.dll
+D:\PSDUAT\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\itext.bouncy-castle-connector.dll
+D:\PSDUAT\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\itext.forms.dll
+D:\PSDUAT\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\itext.io.dll
+D:\PSDUAT\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\itext.kernel.dll
+D:\PSDUAT\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\itext.layout.dll
+D:\PSDUAT\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\itext.pdfa.dll
+D:\PSDUAT\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\itext.pdfua.dll
+D:\PSDUAT\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\itext.sign.dll
+D:\PSDUAT\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\itext.styledxmlparser.dll
+D:\PSDUAT\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\itext.svg.dll
+D:\PSDUAT\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\itext.bouncy-castle-adapter.dll
+D:\PSDUAT\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\bc-fips-1.0.2.dll
+D:\PSDUAT\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\bcpkix-fips-1.0.2.dll
+D:\PSDUAT\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\itext.bouncy-castle-fips-adapter.dll
+D:\PSDUAT\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\itext.commons.dll
+D:\PSDUAT\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\itext.licensing.base.dll
+D:\PSDUAT\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\ICU4N.dll
+D:\PSDUAT\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\J2N.dll
+D:\PSDUAT\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\itext.typography.dll
+D:\PSDUAT\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\itext.html2pdf.dll
+D:\PSDUAT\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\System.Net.Http.Formatting.dll
+D:\PSDUAT\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\System.Web.Http.dll
+D:\PSDUAT\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.Bcl.AsyncInterfaces.dll
+D:\PSDUAT\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.DotNet.PlatformAbstractions.dll
+D:\PSDUAT\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.EntityFrameworkCore.dll
+D:\PSDUAT\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\PSDUAT\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.EntityFrameworkCore.Design.dll
+D:\PSDUAT\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\PSDUAT\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.Extensions.Caching.Memory.dll
+D:\PSDUAT\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.Extensions.DependencyInjection.dll
+D:\PSDUAT\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.Extensions.DependencyModel.dll
+D:\PSDUAT\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.Identity.Client.dll
+D:\PSDUAT\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.IdentityModel.Abstractions.dll
+D:\PSDUAT\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\PSDUAT\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.IdentityModel.Logging.dll
+D:\PSDUAT\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.IdentityModel.Tokens.dll
+D:\PSDUAT\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.OpenApi.dll
+D:\PSDUAT\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.TeamFoundation.DistributedTask.Common.Contracts.dll
+D:\PSDUAT\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\MS.TF.Pipelines.WebApi.NetStandard.dll
+D:\PSDUAT\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.Azure.DevOps.Comments.WebApi.dll
+D:\PSDUAT\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.Azure.Pipelines.WebApi.dll
+D:\PSDUAT\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.TeamFoundation.Build2.WebApi.dll
+D:\PSDUAT\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.TeamFoundation.Core.WebApi.dll
+D:\PSDUAT\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.TeamFoundation.Dashboards.WebApi.dll
+D:\PSDUAT\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.TeamFoundation.Policy.WebApi.dll
+D:\PSDUAT\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.TeamFoundation.SourceControl.WebApi.dll
+D:\PSDUAT\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.TeamFoundation.Test.WebApi.dll
+D:\PSDUAT\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.TeamFoundation.TestManagement.WebApi.dll
+D:\PSDUAT\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.TeamFoundation.Wiki.WebApi.dll
+D:\PSDUAT\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.TeamFoundation.Work.WebApi.dll
+D:\PSDUAT\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.TeamFoundation.WorkItemTracking.Process.WebApi.dll
+D:\PSDUAT\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.TeamFoundation.WorkItemTracking.WebApi.dll
+D:\PSDUAT\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.VisualStudio.Services.TestManagement.TestPlanning.WebApi.dll
+D:\PSDUAT\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.VisualStudio.Services.TestResults.WebApi.dll
+D:\PSDUAT\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.TeamFoundation.Common.dll
+D:\PSDUAT\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.VisualStudio.Services.Common.dll
+D:\PSDUAT\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.VisualStudio.Services.WebApi.dll
+D:\PSDUAT\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.VisualStudio.Services.Client.Interactive.dll
+D:\PSDUAT\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Newtonsoft.Json.dll
+D:\PSDUAT\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Newtonsoft.Json.Bson.dll
+D:\PSDUAT\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Npgsql.dll
+D:\PSDUAT\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Npgsql.EntityFrameworkCore.PostgreSQL.dll
+D:\PSDUAT\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Pipelines.Sockets.Unofficial.dll
+D:\PSDUAT\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\StackExchange.Redis.dll
+D:\PSDUAT\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Swashbuckle.AspNetCore.Swagger.dll
+D:\PSDUAT\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\PSDUAT\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+D:\PSDUAT\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\System.CodeDom.dll
+D:\PSDUAT\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\System.Configuration.ConfigurationManager.dll
+D:\PSDUAT\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\System.Data.SqlClient.dll
+D:\PSDUAT\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\System.Diagnostics.DiagnosticSource.dll
+D:\PSDUAT\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\System.IdentityModel.Tokens.Jwt.dll
+D:\PSDUAT\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\System.Management.dll
+D:\PSDUAT\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\System.Security.Cryptography.ProtectedData.dll
+D:\PSDUAT\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\System.Xml.XPath.XmlDocument.dll
+D:\PSDUAT\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\linux-arm64\native\librdkafka.so
+D:\PSDUAT\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\linux-x64\native\alpine-librdkafka.so
+D:\PSDUAT\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\linux-x64\native\centos8-librdkafka.so
+D:\PSDUAT\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\linux-x64\native\librdkafka.so
+D:\PSDUAT\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\osx-arm64\native\librdkafka.dylib
+D:\PSDUAT\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\osx-x64\native\librdkafka.dylib
+D:\PSDUAT\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\win-x64\native\libcrypto-3-x64.dll
+D:\PSDUAT\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\win-x64\native\libcurl.dll
+D:\PSDUAT\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\win-x64\native\librdkafka.dll
+D:\PSDUAT\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\win-x64\native\librdkafkacpp.dll
+D:\PSDUAT\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\win-x64\native\libssl-3-x64.dll
+D:\PSDUAT\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\win-x64\native\msvcp140.dll
+D:\PSDUAT\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\win-x64\native\vcruntime140.dll
+D:\PSDUAT\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\win-x64\native\zlib1.dll
+D:\PSDUAT\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\win-x64\native\zstd.dll
+D:\PSDUAT\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\win-x86\native\libcrypto-3.dll
+D:\PSDUAT\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\win-x86\native\libcurl.dll
+D:\PSDUAT\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\win-x86\native\librdkafka.dll
+D:\PSDUAT\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\win-x86\native\librdkafkacpp.dll
+D:\PSDUAT\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\win-x86\native\libssl-3.dll
+D:\PSDUAT\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\win-x86\native\msvcp140.dll
+D:\PSDUAT\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\win-x86\native\vcruntime140.dll
+D:\PSDUAT\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\win-x86\native\zlib1.dll
+D:\PSDUAT\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\win-x86\native\zstd.dll
+D:\PSDUAT\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\win-arm64\native\sni.dll
+D:\PSDUAT\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\win-x64\native\sni.dll
+D:\PSDUAT\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\win-x86\native\sni.dll
+D:\PSDUAT\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\unix\lib\netcoreapp2.1\System.Data.SqlClient.dll
+D:\PSDUAT\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\win\lib\netcoreapp2.1\System.Data.SqlClient.dll
+D:\PSDUAT\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\win\lib\net6.0\System.Management.dll
+D:\PSDUAT\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\IMPSHelper.dll
+D:\PSDUAT\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\MACOM.Contracts.dll
+D:\PSDUAT\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\MACOM.GCPPubSubClient.dll
+D:\PSDUAT\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\MACOM.Hosting.dll
+D:\PSDUAT\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\MACOM.Integrations.dll
+D:\PSDUAT\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\MACOM.Monitoring.dll
+D:\PSDUAT\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\MACOM.SDK.dll
+D:\PSDUAT\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\MACOM.SDK.Toolkit.dll
+D:\PSDUAT\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\RedisCacheDemo.dll
+D:\PSDUAT\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\TokenManager.dll
+D:\PSDUAT\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\RedisCacheDemo.pdb
+D:\PSDUAT\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\TokenManager.pdb
+D:\PSDUAT\maben_psd\PSDMODULE\PSDMODULE\obj\Debug\net6.0\PSDMODULE.csproj.AssemblyReference.cache
+D:\PSDUAT\maben_psd\PSDMODULE\PSDMODULE\obj\Debug\net6.0\PSDMODULE.GeneratedMSBuildEditorConfig.editorconfig
+D:\PSDUAT\maben_psd\PSDMODULE\PSDMODULE\obj\Debug\net6.0\PSDMODULE.AssemblyInfoInputs.cache
+D:\PSDUAT\maben_psd\PSDMODULE\PSDMODULE\obj\Debug\net6.0\PSDMODULE.AssemblyInfo.cs
+D:\PSDUAT\maben_psd\PSDMODULE\PSDMODULE\obj\Debug\net6.0\PSDMODULE.csproj.CoreCompileInputs.cache
+D:\PSDUAT\maben_psd\PSDMODULE\PSDMODULE\obj\Debug\net6.0\PSDMODULE.MvcApplicationPartsAssemblyInfo.cs
+D:\PSDUAT\maben_psd\PSDMODULE\PSDMODULE\obj\Debug\net6.0\PSDMODULE.MvcApplicationPartsAssemblyInfo.cache
+D:\PSDUAT\maben_psd\PSDMODULE\PSDMODULE\obj\Debug\net6.0\staticwebassets.build.json
+D:\PSDUAT\maben_psd\PSDMODULE\PSDMODULE\obj\Debug\net6.0\staticwebassets.development.json
+D:\PSDUAT\maben_psd\PSDMODULE\PSDMODULE\obj\Debug\net6.0\staticwebassets\msbuild.PSDMODULE.Microsoft.AspNetCore.StaticWebAssets.props
+D:\PSDUAT\maben_psd\PSDMODULE\PSDMODULE\obj\Debug\net6.0\staticwebassets\msbuild.build.PSDMODULE.props
+D:\PSDUAT\maben_psd\PSDMODULE\PSDMODULE\obj\Debug\net6.0\staticwebassets\msbuild.buildMultiTargeting.PSDMODULE.props
+D:\PSDUAT\maben_psd\PSDMODULE\PSDMODULE\obj\Debug\net6.0\staticwebassets\msbuild.buildTransitive.PSDMODULE.props
+D:\PSDUAT\maben_psd\PSDMODULE\PSDMODULE\obj\Debug\net6.0\staticwebassets.pack.json
+D:\PSDUAT\maben_psd\PSDMODULE\PSDMODULE\obj\Debug\net6.0\scopedcss\bundle\PSDMODULE.styles.css
+D:\PSDUAT\maben_psd\PSDMODULE\PSDMODULE\obj\Debug\net6.0\PSDMODULE.csproj.CopyComplete
+D:\PSDUAT\maben_psd\PSDMODULE\PSDMODULE\obj\Debug\net6.0\PSDMODULE.dll
+D:\PSDUAT\maben_psd\PSDMODULE\PSDMODULE\obj\Debug\net6.0\refint\PSDMODULE.dll
+D:\PSDUAT\maben_psd\PSDMODULE\PSDMODULE\obj\Debug\net6.0\PSDMODULE.pdb
+D:\PSDUAT\maben_psd\PSDMODULE\PSDMODULE\obj\Debug\net6.0\PSDMODULE.genruntimeconfig.cache
+D:\PSDUAT\maben_psd\PSDMODULE\PSDMODULE\obj\Debug\net6.0\ref\PSDMODULE.dll
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\App.Config
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\appsettings.Development.json
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\appsettings.json
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Macom.Vault.Lib.deps.json
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Macom.Vault.Lib.runtimeconfig.json
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Macom.Vault.Lib.exe
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\PSDMODULE.exe
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Dlls\MACOM.Hosting.dll
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\PSDModelClass\ApplicationFormReprint\psdsampleApplicationform.html
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\PSDModelClass\VoucherPdf\settle.html
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\PSDMODULE.dll.config
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\PSDMODULE.deps.json
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\PSDMODULE.runtimeconfig.json
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\PSDMODULE.dll
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\PSDMODULE.pdb
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\BouncyCastle.Cryptography.dll
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Confluent.Kafka.dll
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Google.Api.CommonProtos.dll
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Google.Api.Gax.dll
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Google.Api.Gax.Grpc.dll
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Google.Apis.dll
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Google.Apis.Auth.dll
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Google.Apis.Core.dll
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Google.Cloud.Iam.V1.dll
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Google.Cloud.PubSub.V1.dll
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Google.Protobuf.dll
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Grpc.Auth.dll
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Grpc.Core.Api.dll
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Grpc.Net.Client.dll
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Grpc.Net.Common.dll
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Humanizer.dll
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\itext.barcodes.dll
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\itext.bouncy-castle-connector.dll
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\itext.forms.dll
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\itext.io.dll
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\itext.kernel.dll
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\itext.layout.dll
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\itext.pdfa.dll
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\itext.pdfua.dll
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\itext.sign.dll
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\itext.styledxmlparser.dll
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\itext.svg.dll
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\itext.bouncy-castle-adapter.dll
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\bc-fips-1.0.2.dll
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\bcpkix-fips-1.0.2.dll
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\itext.bouncy-castle-fips-adapter.dll
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\itext.commons.dll
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\itext.licensing.base.dll
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\ICU4N.dll
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\J2N.dll
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\itext.typography.dll
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\itext.html2pdf.dll
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\System.Net.Http.Formatting.dll
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\System.Web.Http.dll
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.Bcl.AsyncInterfaces.dll
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.DotNet.PlatformAbstractions.dll
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.EntityFrameworkCore.dll
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.EntityFrameworkCore.Design.dll
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.Extensions.Caching.Memory.dll
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.Extensions.DependencyInjection.dll
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.Extensions.DependencyModel.dll
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.Identity.Client.dll
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.IdentityModel.Abstractions.dll
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.IdentityModel.Logging.dll
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.IdentityModel.Tokens.dll
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.OpenApi.dll
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.TeamFoundation.DistributedTask.Common.Contracts.dll
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\MS.TF.Pipelines.WebApi.NetStandard.dll
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.Azure.DevOps.Comments.WebApi.dll
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.Azure.Pipelines.WebApi.dll
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.TeamFoundation.Build2.WebApi.dll
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.TeamFoundation.Core.WebApi.dll
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.TeamFoundation.Dashboards.WebApi.dll
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.TeamFoundation.Policy.WebApi.dll
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.TeamFoundation.SourceControl.WebApi.dll
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.TeamFoundation.Test.WebApi.dll
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.TeamFoundation.TestManagement.WebApi.dll
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.TeamFoundation.Wiki.WebApi.dll
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.TeamFoundation.Work.WebApi.dll
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.TeamFoundation.WorkItemTracking.Process.WebApi.dll
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.TeamFoundation.WorkItemTracking.WebApi.dll
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.VisualStudio.Services.TestManagement.TestPlanning.WebApi.dll
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.VisualStudio.Services.TestResults.WebApi.dll
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.TeamFoundation.Common.dll
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.VisualStudio.Services.Common.dll
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.VisualStudio.Services.WebApi.dll
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.VisualStudio.Services.Client.Interactive.dll
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Newtonsoft.Json.dll
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Newtonsoft.Json.Bson.dll
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Npgsql.dll
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Npgsql.EntityFrameworkCore.PostgreSQL.dll
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Pipelines.Sockets.Unofficial.dll
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\StackExchange.Redis.dll
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Swashbuckle.AspNetCore.Swagger.dll
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\System.CodeDom.dll
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\System.Configuration.ConfigurationManager.dll
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\System.Data.SqlClient.dll
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\System.Diagnostics.DiagnosticSource.dll
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\System.IdentityModel.Tokens.Jwt.dll
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\System.Management.dll
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\System.Security.Cryptography.ProtectedData.dll
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\System.Text.Encodings.Web.dll
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\System.Text.Json.dll
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\System.Xml.XPath.XmlDocument.dll
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\VaultSharp.dll
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\linux-arm64\native\librdkafka.so
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\linux-x64\native\alpine-librdkafka.so
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\linux-x64\native\centos8-librdkafka.so
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\linux-x64\native\librdkafka.so
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\osx-arm64\native\librdkafka.dylib
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\osx-x64\native\librdkafka.dylib
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\win-x64\native\libcrypto-3-x64.dll
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\win-x64\native\libcurl.dll
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\win-x64\native\librdkafka.dll
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\win-x64\native\librdkafkacpp.dll
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\win-x64\native\libssl-3-x64.dll
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\win-x64\native\msvcp140.dll
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\win-x64\native\vcruntime140.dll
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\win-x64\native\zlib1.dll
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\win-x64\native\zstd.dll
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\win-x86\native\libcrypto-3.dll
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\win-x86\native\libcurl.dll
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\win-x86\native\librdkafka.dll
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\win-x86\native\librdkafkacpp.dll
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\win-x86\native\libssl-3.dll
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\win-x86\native\msvcp140.dll
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\win-x86\native\vcruntime140.dll
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\win-x86\native\zlib1.dll
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\win-x86\native\zstd.dll
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\win-arm64\native\sni.dll
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\win-x64\native\sni.dll
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\win-x86\native\sni.dll
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\unix\lib\netcoreapp2.1\System.Data.SqlClient.dll
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\win\lib\netcoreapp2.1\System.Data.SqlClient.dll
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\win\lib\net6.0\System.Management.dll
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\browser\lib\net6.0\System.Text.Encodings.Web.dll
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\IMPSHelper.dll
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\MACOM.Contracts.dll
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\MACOM.GCPPubSubClient.dll
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\MACOM.Hosting.dll
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\MACOM.Integrations.dll
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\MACOM.Monitoring.dll
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\MACOM.SDK.dll
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\MACOM.SDK.Toolkit.dll
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Macom.Vault.Lib.dll
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\RedisCacheDemo.dll
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\TokenManager.dll
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Macom.Vault.Lib.pdb
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\RedisCacheDemo.pdb
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\TokenManager.pdb
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\obj\Debug\net6.0\PSDMODULE.csproj.AssemblyReference.cache
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\obj\Debug\net6.0\PSDMODULE.GeneratedMSBuildEditorConfig.editorconfig
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\obj\Debug\net6.0\PSDMODULE.AssemblyInfoInputs.cache
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\obj\Debug\net6.0\PSDMODULE.AssemblyInfo.cs
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\obj\Debug\net6.0\PSDMODULE.csproj.CoreCompileInputs.cache
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\obj\Debug\net6.0\PSDMODULE.MvcApplicationPartsAssemblyInfo.cs
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\obj\Debug\net6.0\PSDMODULE.MvcApplicationPartsAssemblyInfo.cache
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\obj\Debug\net6.0\staticwebassets.build.json
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\obj\Debug\net6.0\staticwebassets.development.json
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\obj\Debug\net6.0\staticwebassets\msbuild.PSDMODULE.Microsoft.AspNetCore.StaticWebAssets.props
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\obj\Debug\net6.0\staticwebassets\msbuild.build.PSDMODULE.props
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\obj\Debug\net6.0\staticwebassets\msbuild.buildMultiTargeting.PSDMODULE.props
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\obj\Debug\net6.0\staticwebassets\msbuild.buildTransitive.PSDMODULE.props
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\obj\Debug\net6.0\staticwebassets.pack.json
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\obj\Debug\net6.0\scopedcss\bundle\PSDMODULE.styles.css
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\obj\Debug\net6.0\PSDMODULE.csproj.Up2Date
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\obj\Debug\net6.0\PSDMODULE.dll
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\obj\Debug\net6.0\refint\PSDMODULE.dll
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\obj\Debug\net6.0\PSDMODULE.pdb
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\obj\Debug\net6.0\PSDMODULE.genruntimeconfig.cache
+D:\LIVE SDRDVRDTD\PSDLIVEPOSTGRES\maben_psd\PSDMODULE\PSDMODULE\obj\Debug\net6.0\ref\PSDMODULE.dll
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\App.Config
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\appsettings.Development.json
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\appsettings.json
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Macom.Vault.Lib.deps.json
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Macom.Vault.Lib.runtimeconfig.json
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Macom.Vault.Lib.exe
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\PSDMODULE.exe
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Dlls\MACOM.Hosting.dll
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\PSDModelClass\ApplicationFormReprint\psdsampleApplicationform.html
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\PSDModelClass\VoucherPdf\settle.html
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\PSDMODULE.dll.config
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\PSDMODULE.deps.json
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\PSDMODULE.runtimeconfig.json
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\PSDMODULE.dll
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\PSDMODULE.pdb
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\BouncyCastle.Cryptography.dll
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Confluent.Kafka.dll
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Google.Api.CommonProtos.dll
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Google.Api.Gax.dll
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Google.Api.Gax.Grpc.dll
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Google.Apis.dll
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Google.Apis.Auth.dll
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Google.Apis.Core.dll
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Google.Cloud.Iam.V1.dll
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Google.Cloud.PubSub.V1.dll
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Google.Protobuf.dll
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Grpc.Auth.dll
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Grpc.Core.Api.dll
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Grpc.Net.Client.dll
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Grpc.Net.Common.dll
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Humanizer.dll
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\itext.barcodes.dll
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\itext.bouncy-castle-connector.dll
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\itext.forms.dll
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\itext.io.dll
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\itext.kernel.dll
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\itext.layout.dll
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\itext.pdfa.dll
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\itext.pdfua.dll
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\itext.sign.dll
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\itext.styledxmlparser.dll
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\itext.svg.dll
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\itext.bouncy-castle-adapter.dll
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\bc-fips-1.0.2.dll
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\bcpkix-fips-1.0.2.dll
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\itext.bouncy-castle-fips-adapter.dll
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\itext.commons.dll
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\itext.licensing.base.dll
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\ICU4N.dll
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\J2N.dll
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\itext.typography.dll
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\itext.html2pdf.dll
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\System.Net.Http.Formatting.dll
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\System.Web.Http.dll
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.Bcl.AsyncInterfaces.dll
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.DotNet.PlatformAbstractions.dll
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.EntityFrameworkCore.dll
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.EntityFrameworkCore.Design.dll
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.Extensions.Caching.Memory.dll
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.Extensions.DependencyInjection.dll
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.Extensions.DependencyModel.dll
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.Identity.Client.dll
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.IdentityModel.Abstractions.dll
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.IdentityModel.Logging.dll
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.IdentityModel.Tokens.dll
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.OpenApi.dll
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.TeamFoundation.DistributedTask.Common.Contracts.dll
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\MS.TF.Pipelines.WebApi.NetStandard.dll
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.Azure.DevOps.Comments.WebApi.dll
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.Azure.Pipelines.WebApi.dll
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.TeamFoundation.Build2.WebApi.dll
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.TeamFoundation.Core.WebApi.dll
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.TeamFoundation.Dashboards.WebApi.dll
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.TeamFoundation.Policy.WebApi.dll
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.TeamFoundation.SourceControl.WebApi.dll
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.TeamFoundation.Test.WebApi.dll
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.TeamFoundation.TestManagement.WebApi.dll
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.TeamFoundation.Wiki.WebApi.dll
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.TeamFoundation.Work.WebApi.dll
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.TeamFoundation.WorkItemTracking.Process.WebApi.dll
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.TeamFoundation.WorkItemTracking.WebApi.dll
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.VisualStudio.Services.TestManagement.TestPlanning.WebApi.dll
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.VisualStudio.Services.TestResults.WebApi.dll
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.TeamFoundation.Common.dll
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.VisualStudio.Services.Common.dll
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.VisualStudio.Services.WebApi.dll
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.VisualStudio.Services.Client.Interactive.dll
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Newtonsoft.Json.dll
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Newtonsoft.Json.Bson.dll
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Npgsql.dll
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Npgsql.EntityFrameworkCore.PostgreSQL.dll
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Pipelines.Sockets.Unofficial.dll
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\StackExchange.Redis.dll
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Swashbuckle.AspNetCore.Swagger.dll
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\System.CodeDom.dll
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\System.Configuration.ConfigurationManager.dll
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\System.Data.SqlClient.dll
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\System.Diagnostics.DiagnosticSource.dll
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\System.IdentityModel.Tokens.Jwt.dll
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\System.Management.dll
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\System.Security.Cryptography.ProtectedData.dll
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\System.Text.Encodings.Web.dll
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\System.Text.Json.dll
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\System.Xml.XPath.XmlDocument.dll
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\VaultSharp.dll
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\linux-arm64\native\librdkafka.so
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\linux-x64\native\alpine-librdkafka.so
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\linux-x64\native\centos8-librdkafka.so
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\linux-x64\native\librdkafka.so
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\osx-arm64\native\librdkafka.dylib
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\osx-x64\native\librdkafka.dylib
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\win-x64\native\libcrypto-3-x64.dll
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\win-x64\native\libcurl.dll
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\win-x64\native\librdkafka.dll
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\win-x64\native\librdkafkacpp.dll
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\win-x64\native\libssl-3-x64.dll
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\win-x64\native\msvcp140.dll
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\win-x64\native\vcruntime140.dll
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\win-x64\native\zlib1.dll
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\win-x64\native\zstd.dll
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\win-x86\native\libcrypto-3.dll
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\win-x86\native\libcurl.dll
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\win-x86\native\librdkafka.dll
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\win-x86\native\librdkafkacpp.dll
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\win-x86\native\libssl-3.dll
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\win-x86\native\msvcp140.dll
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\win-x86\native\vcruntime140.dll
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\win-x86\native\zlib1.dll
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\win-x86\native\zstd.dll
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\win-arm64\native\sni.dll
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\win-x64\native\sni.dll
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\win-x86\native\sni.dll
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\unix\lib\netcoreapp2.1\System.Data.SqlClient.dll
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\win\lib\netcoreapp2.1\System.Data.SqlClient.dll
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\win\lib\net6.0\System.Management.dll
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\browser\lib\net6.0\System.Text.Encodings.Web.dll
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\IMPSHelper.dll
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\MACOM.Contracts.dll
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\MACOM.GCPPubSubClient.dll
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\MACOM.Hosting.dll
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\MACOM.Integrations.dll
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\MACOM.Monitoring.dll
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\MACOM.SDK.dll
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\MACOM.SDK.Toolkit.dll
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Macom.Vault.Lib.dll
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\RedisCacheDemo.dll
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\TokenManager.dll
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Macom.Vault.Lib.pdb
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\RedisCacheDemo.pdb
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\TokenManager.pdb
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\PSDMODULE\obj\Debug\net6.0\PSDMODULE.csproj.AssemblyReference.cache
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\PSDMODULE\obj\Debug\net6.0\PSDMODULE.GeneratedMSBuildEditorConfig.editorconfig
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\PSDMODULE\obj\Debug\net6.0\PSDMODULE.AssemblyInfoInputs.cache
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\PSDMODULE\obj\Debug\net6.0\PSDMODULE.AssemblyInfo.cs
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\PSDMODULE\obj\Debug\net6.0\PSDMODULE.csproj.CoreCompileInputs.cache
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\PSDMODULE\obj\Debug\net6.0\PSDMODULE.MvcApplicationPartsAssemblyInfo.cs
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\PSDMODULE\obj\Debug\net6.0\PSDMODULE.MvcApplicationPartsAssemblyInfo.cache
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\PSDMODULE\obj\Debug\net6.0\staticwebassets.build.json
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\PSDMODULE\obj\Debug\net6.0\staticwebassets.development.json
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\PSDMODULE\obj\Debug\net6.0\staticwebassets\msbuild.PSDMODULE.Microsoft.AspNetCore.StaticWebAssets.props
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\PSDMODULE\obj\Debug\net6.0\staticwebassets\msbuild.build.PSDMODULE.props
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\PSDMODULE\obj\Debug\net6.0\staticwebassets\msbuild.buildMultiTargeting.PSDMODULE.props
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\PSDMODULE\obj\Debug\net6.0\staticwebassets\msbuild.buildTransitive.PSDMODULE.props
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\PSDMODULE\obj\Debug\net6.0\staticwebassets.pack.json
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\PSDMODULE\obj\Debug\net6.0\scopedcss\bundle\PSDMODULE.styles.css
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\PSDMODULE\obj\Debug\net6.0\PSDMODULE.csproj.Up2Date
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\PSDMODULE\obj\Debug\net6.0\PSDMODULE.dll
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\PSDMODULE\obj\Debug\net6.0\refint\PSDMODULE.dll
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\PSDMODULE\obj\Debug\net6.0\PSDMODULE.pdb
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\PSDMODULE\obj\Debug\net6.0\PSDMODULE.genruntimeconfig.cache
+D:\PSDPOSTGRE\maben_psd\PSDMODULE\PSDMODULE\obj\Debug\net6.0\ref\PSDMODULE.dll
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Macom.Vault.Lib.deps.json
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Macom.Vault.Lib.runtimeconfig.json
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Macom.Vault.Lib.exe
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\System.Text.Encodings.Web.dll
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\System.Text.Json.dll
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\VaultSharp.dll
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\browser\lib\net6.0\System.Text.Encodings.Web.dll
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Macom.Vault.Lib.dll
+D:\UAT\PSDPostgreEncrypt\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Macom.Vault.Lib.pdb
+D:\CAST_PSD\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Macom.Vault.Lib.deps.json
+D:\CAST_PSD\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Macom.Vault.Lib.runtimeconfig.json
+D:\CAST_PSD\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Macom.Vault.Lib.exe
+D:\CAST_PSD\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\App.Config
+D:\CAST_PSD\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\appsettings.Development.json
+D:\CAST_PSD\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\appsettings.json
+D:\CAST_PSD\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\PSDMODULE.exe
+D:\CAST_PSD\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Dlls\MACOM.Hosting.dll
+D:\CAST_PSD\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\PSDModelClass\ApplicationFormReprint\psdsampleApplicationform.html
+D:\CAST_PSD\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\PSDModelClass\VoucherPdf\settle.html
+D:\CAST_PSD\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\PSDMODULE.dll.config
+D:\CAST_PSD\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\PSDMODULE.deps.json
+D:\CAST_PSD\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\PSDMODULE.runtimeconfig.json
+D:\CAST_PSD\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\PSDMODULE.dll
+D:\CAST_PSD\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\PSDMODULE.pdb
+D:\CAST_PSD\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\BouncyCastle.Cryptography.dll
+D:\CAST_PSD\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Confluent.Kafka.dll
+D:\CAST_PSD\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Google.Api.CommonProtos.dll
+D:\CAST_PSD\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Google.Api.Gax.dll
+D:\CAST_PSD\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Google.Api.Gax.Grpc.dll
+D:\CAST_PSD\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Google.Apis.dll
+D:\CAST_PSD\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Google.Apis.Auth.dll
+D:\CAST_PSD\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Google.Apis.Core.dll
+D:\CAST_PSD\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Google.Cloud.Iam.V1.dll
+D:\CAST_PSD\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Google.Cloud.PubSub.V1.dll
+D:\CAST_PSD\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Google.Protobuf.dll
+D:\CAST_PSD\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Grpc.Auth.dll
+D:\CAST_PSD\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Grpc.Core.Api.dll
+D:\CAST_PSD\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Grpc.Net.Client.dll
+D:\CAST_PSD\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Grpc.Net.Common.dll
+D:\CAST_PSD\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Humanizer.dll
+D:\CAST_PSD\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\itext.barcodes.dll
+D:\CAST_PSD\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\itext.bouncy-castle-connector.dll
+D:\CAST_PSD\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\itext.forms.dll
+D:\CAST_PSD\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\itext.io.dll
+D:\CAST_PSD\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\itext.kernel.dll
+D:\CAST_PSD\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\itext.layout.dll
+D:\CAST_PSD\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\itext.pdfa.dll
+D:\CAST_PSD\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\itext.pdfua.dll
+D:\CAST_PSD\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\itext.sign.dll
+D:\CAST_PSD\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\itext.styledxmlparser.dll
+D:\CAST_PSD\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\itext.svg.dll
+D:\CAST_PSD\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\itext.bouncy-castle-adapter.dll
+D:\CAST_PSD\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\bc-fips-1.0.2.dll
+D:\CAST_PSD\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\bcpkix-fips-1.0.2.dll
+D:\CAST_PSD\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\itext.bouncy-castle-fips-adapter.dll
+D:\CAST_PSD\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\itext.commons.dll
+D:\CAST_PSD\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\itext.licensing.base.dll
+D:\CAST_PSD\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\ICU4N.dll
+D:\CAST_PSD\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\J2N.dll
+D:\CAST_PSD\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\itext.typography.dll
+D:\CAST_PSD\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\itext.html2pdf.dll
+D:\CAST_PSD\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\System.Net.Http.Formatting.dll
+D:\CAST_PSD\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\System.Web.Http.dll
+D:\CAST_PSD\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.Bcl.AsyncInterfaces.dll
+D:\CAST_PSD\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.DotNet.PlatformAbstractions.dll
+D:\CAST_PSD\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.EntityFrameworkCore.dll
+D:\CAST_PSD\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\CAST_PSD\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.EntityFrameworkCore.Design.dll
+D:\CAST_PSD\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\CAST_PSD\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.Extensions.Caching.Memory.dll
+D:\CAST_PSD\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.Extensions.DependencyInjection.dll
+D:\CAST_PSD\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.Extensions.DependencyModel.dll
+D:\CAST_PSD\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.Identity.Client.dll
+D:\CAST_PSD\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.IdentityModel.Abstractions.dll
+D:\CAST_PSD\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\CAST_PSD\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.IdentityModel.Logging.dll
+D:\CAST_PSD\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.IdentityModel.Tokens.dll
+D:\CAST_PSD\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.OpenApi.dll
+D:\CAST_PSD\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.TeamFoundation.DistributedTask.Common.Contracts.dll
+D:\CAST_PSD\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\MS.TF.Pipelines.WebApi.NetStandard.dll
+D:\CAST_PSD\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.Azure.DevOps.Comments.WebApi.dll
+D:\CAST_PSD\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.Azure.Pipelines.WebApi.dll
+D:\CAST_PSD\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.TeamFoundation.Build2.WebApi.dll
+D:\CAST_PSD\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.TeamFoundation.Core.WebApi.dll
+D:\CAST_PSD\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.TeamFoundation.Dashboards.WebApi.dll
+D:\CAST_PSD\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.TeamFoundation.Policy.WebApi.dll
+D:\CAST_PSD\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.TeamFoundation.SourceControl.WebApi.dll
+D:\CAST_PSD\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.TeamFoundation.Test.WebApi.dll
+D:\CAST_PSD\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.TeamFoundation.TestManagement.WebApi.dll
+D:\CAST_PSD\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.TeamFoundation.Wiki.WebApi.dll
+D:\CAST_PSD\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.TeamFoundation.Work.WebApi.dll
+D:\CAST_PSD\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.TeamFoundation.WorkItemTracking.Process.WebApi.dll
+D:\CAST_PSD\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.TeamFoundation.WorkItemTracking.WebApi.dll
+D:\CAST_PSD\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.VisualStudio.Services.TestManagement.TestPlanning.WebApi.dll
+D:\CAST_PSD\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.VisualStudio.Services.TestResults.WebApi.dll
+D:\CAST_PSD\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.TeamFoundation.Common.dll
+D:\CAST_PSD\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.VisualStudio.Services.Common.dll
+D:\CAST_PSD\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.VisualStudio.Services.WebApi.dll
+D:\CAST_PSD\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.VisualStudio.Services.Client.Interactive.dll
+D:\CAST_PSD\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Newtonsoft.Json.dll
+D:\CAST_PSD\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Newtonsoft.Json.Bson.dll
+D:\CAST_PSD\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Npgsql.dll
+D:\CAST_PSD\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Npgsql.EntityFrameworkCore.PostgreSQL.dll
+D:\CAST_PSD\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Pipelines.Sockets.Unofficial.dll
+D:\CAST_PSD\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\StackExchange.Redis.dll
+D:\CAST_PSD\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Swashbuckle.AspNetCore.Swagger.dll
+D:\CAST_PSD\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\CAST_PSD\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+D:\CAST_PSD\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\System.CodeDom.dll
+D:\CAST_PSD\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\System.Configuration.ConfigurationManager.dll
+D:\CAST_PSD\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\System.Data.SqlClient.dll
+D:\CAST_PSD\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\System.Diagnostics.DiagnosticSource.dll
+D:\CAST_PSD\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\System.IdentityModel.Tokens.Jwt.dll
+D:\CAST_PSD\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\System.Management.dll
+D:\CAST_PSD\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\System.Security.Cryptography.ProtectedData.dll
+D:\CAST_PSD\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\System.Text.Encodings.Web.dll
+D:\CAST_PSD\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\System.Text.Json.dll
+D:\CAST_PSD\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\System.Xml.XPath.XmlDocument.dll
+D:\CAST_PSD\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\VaultSharp.dll
+D:\CAST_PSD\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\linux-arm64\native\librdkafka.so
+D:\CAST_PSD\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\linux-x64\native\alpine-librdkafka.so
+D:\CAST_PSD\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\linux-x64\native\centos8-librdkafka.so
+D:\CAST_PSD\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\linux-x64\native\librdkafka.so
+D:\CAST_PSD\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\osx-arm64\native\librdkafka.dylib
+D:\CAST_PSD\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\osx-x64\native\librdkafka.dylib
+D:\CAST_PSD\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\win-x64\native\libcrypto-3-x64.dll
+D:\CAST_PSD\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\win-x64\native\libcurl.dll
+D:\CAST_PSD\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\win-x64\native\librdkafka.dll
+D:\CAST_PSD\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\win-x64\native\librdkafkacpp.dll
+D:\CAST_PSD\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\win-x64\native\libssl-3-x64.dll
+D:\CAST_PSD\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\win-x64\native\msvcp140.dll
+D:\CAST_PSD\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\win-x64\native\vcruntime140.dll
+D:\CAST_PSD\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\win-x64\native\zlib1.dll
+D:\CAST_PSD\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\win-x64\native\zstd.dll
+D:\CAST_PSD\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\win-x86\native\libcrypto-3.dll
+D:\CAST_PSD\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\win-x86\native\libcurl.dll
+D:\CAST_PSD\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\win-x86\native\librdkafka.dll
+D:\CAST_PSD\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\win-x86\native\librdkafkacpp.dll
+D:\CAST_PSD\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\win-x86\native\libssl-3.dll
+D:\CAST_PSD\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\win-x86\native\msvcp140.dll
+D:\CAST_PSD\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\win-x86\native\vcruntime140.dll
+D:\CAST_PSD\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\win-x86\native\zlib1.dll
+D:\CAST_PSD\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\win-x86\native\zstd.dll
+D:\CAST_PSD\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\win-arm64\native\sni.dll
+D:\CAST_PSD\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\win-x64\native\sni.dll
+D:\CAST_PSD\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\win-x86\native\sni.dll
+D:\CAST_PSD\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\unix\lib\netcoreapp2.1\System.Data.SqlClient.dll
+D:\CAST_PSD\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\win\lib\netcoreapp2.1\System.Data.SqlClient.dll
+D:\CAST_PSD\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\win\lib\net6.0\System.Management.dll
+D:\CAST_PSD\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\browser\lib\net6.0\System.Text.Encodings.Web.dll
+D:\CAST_PSD\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\IMPSHelper.dll
+D:\CAST_PSD\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\MACOM.Contracts.dll
+D:\CAST_PSD\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\MACOM.GCPPubSubClient.dll
+D:\CAST_PSD\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\MACOM.Hosting.dll
+D:\CAST_PSD\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\MACOM.Integrations.dll
+D:\CAST_PSD\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\MACOM.Monitoring.dll
+D:\CAST_PSD\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\MACOM.SDK.dll
+D:\CAST_PSD\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\MACOM.SDK.Toolkit.dll
+D:\CAST_PSD\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Macom.Vault.Lib.dll
+D:\CAST_PSD\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\RedisCacheDemo.dll
+D:\CAST_PSD\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\TokenManager.dll
+D:\CAST_PSD\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Macom.Vault.Lib.pdb
+D:\CAST_PSD\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\RedisCacheDemo.pdb
+D:\CAST_PSD\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\TokenManager.pdb
+D:\CAST_PSD\maben_psd\PSDMODULE\PSDMODULE\obj\Debug\net6.0\PSDMODULE.csproj.AssemblyReference.cache
+D:\CAST_PSD\maben_psd\PSDMODULE\PSDMODULE\obj\Debug\net6.0\PSDMODULE.GeneratedMSBuildEditorConfig.editorconfig
+D:\CAST_PSD\maben_psd\PSDMODULE\PSDMODULE\obj\Debug\net6.0\PSDMODULE.AssemblyInfoInputs.cache
+D:\CAST_PSD\maben_psd\PSDMODULE\PSDMODULE\obj\Debug\net6.0\PSDMODULE.AssemblyInfo.cs
+D:\CAST_PSD\maben_psd\PSDMODULE\PSDMODULE\obj\Debug\net6.0\PSDMODULE.csproj.CoreCompileInputs.cache
+D:\CAST_PSD\maben_psd\PSDMODULE\PSDMODULE\obj\Debug\net6.0\PSDMODULE.MvcApplicationPartsAssemblyInfo.cs
+D:\CAST_PSD\maben_psd\PSDMODULE\PSDMODULE\obj\Debug\net6.0\PSDMODULE.MvcApplicationPartsAssemblyInfo.cache
+D:\CAST_PSD\maben_psd\PSDMODULE\PSDMODULE\obj\Debug\net6.0\staticwebassets.build.json
+D:\CAST_PSD\maben_psd\PSDMODULE\PSDMODULE\obj\Debug\net6.0\staticwebassets.development.json
+D:\CAST_PSD\maben_psd\PSDMODULE\PSDMODULE\obj\Debug\net6.0\staticwebassets\msbuild.PSDMODULE.Microsoft.AspNetCore.StaticWebAssets.props
+D:\CAST_PSD\maben_psd\PSDMODULE\PSDMODULE\obj\Debug\net6.0\staticwebassets\msbuild.build.PSDMODULE.props
+D:\CAST_PSD\maben_psd\PSDMODULE\PSDMODULE\obj\Debug\net6.0\staticwebassets\msbuild.buildMultiTargeting.PSDMODULE.props
+D:\CAST_PSD\maben_psd\PSDMODULE\PSDMODULE\obj\Debug\net6.0\staticwebassets\msbuild.buildTransitive.PSDMODULE.props
+D:\CAST_PSD\maben_psd\PSDMODULE\PSDMODULE\obj\Debug\net6.0\staticwebassets.pack.json
+D:\CAST_PSD\maben_psd\PSDMODULE\PSDMODULE\obj\Debug\net6.0\scopedcss\bundle\PSDMODULE.styles.css
+D:\CAST_PSD\maben_psd\PSDMODULE\PSDMODULE\obj\Debug\net6.0\PSDMODULE.csproj.Up2Date
+D:\CAST_PSD\maben_psd\PSDMODULE\PSDMODULE\obj\Debug\net6.0\PSDMODULE.dll
+D:\CAST_PSD\maben_psd\PSDMODULE\PSDMODULE\obj\Debug\net6.0\refint\PSDMODULE.dll
+D:\CAST_PSD\maben_psd\PSDMODULE\PSDMODULE\obj\Debug\net6.0\PSDMODULE.pdb
+D:\CAST_PSD\maben_psd\PSDMODULE\PSDMODULE\obj\Debug\net6.0\PSDMODULE.genruntimeconfig.cache
+D:\CAST_PSD\maben_psd\PSDMODULE\PSDMODULE\obj\Debug\net6.0\ref\PSDMODULE.dll
+D:\NewGit POSTGRE PROJECTS\UAT POSTGRE\PSD_UAT_POSTGRES_VAPT\maben_psd\PSDMODULE\PSDMODULE\obj\Debug\net6.0\PSDMODULE.csproj.AssemblyReference.cache
+D:\NewGit POSTGRE PROJECTS\UAT POSTGRE\PSD_UAT_POSTGRES_VAPT\maben_psd\PSDMODULE\PSDMODULE\obj\Debug\net6.0\PSDMODULE.GeneratedMSBuildEditorConfig.editorconfig
+D:\NewGit POSTGRE PROJECTS\UAT POSTGRE\PSD_UAT_POSTGRES_VAPT\maben_psd\PSDMODULE\PSDMODULE\obj\Debug\net6.0\PSDMODULE.AssemblyInfoInputs.cache
+D:\NewGit POSTGRE PROJECTS\UAT POSTGRE\PSD_UAT_POSTGRES_VAPT\maben_psd\PSDMODULE\PSDMODULE\obj\Debug\net6.0\PSDMODULE.AssemblyInfo.cs
+D:\NewGit POSTGRE PROJECTS\UAT POSTGRE\PSD_UAT_POSTGRES_VAPT\maben_psd\PSDMODULE\PSDMODULE\obj\Debug\net6.0\PSDMODULE.csproj.CoreCompileInputs.cache
+D:\NewGit POSTGRE PROJECTS\UAT POSTGRE\PSD_UAT_POSTGRES_VAPT\maben_psd\PSDMODULE\PSDMODULE\obj\Debug\net6.0\PSDMODULE.MvcApplicationPartsAssemblyInfo.cs
+D:\NewGit POSTGRE PROJECTS\UAT POSTGRE\PSD_UAT_POSTGRES_VAPT\maben_psd\PSDMODULE\PSDMODULE\obj\Debug\net6.0\PSDMODULE.MvcApplicationPartsAssemblyInfo.cache
+D:\cstpsd\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Macom.Vault.Lib.deps.json
+D:\cstpsd\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Macom.Vault.Lib.runtimeconfig.json
+D:\cstpsd\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Macom.Vault.Lib.exe
+D:\cstpsd\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\App.Config
+D:\cstpsd\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\appsettings.Development.json
+D:\cstpsd\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\appsettings.json
+D:\cstpsd\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\PSDMODULE.exe
+D:\cstpsd\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Dlls\MACOM.Hosting.dll
+D:\cstpsd\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\PSDModelClass\ApplicationFormReprint\psdsampleApplicationform.html
+D:\cstpsd\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\PSDModelClass\VoucherPdf\settle.html
+D:\cstpsd\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\PSDMODULE.dll.config
+D:\cstpsd\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\PSDMODULE.deps.json
+D:\cstpsd\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\PSDMODULE.runtimeconfig.json
+D:\cstpsd\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\PSDMODULE.dll
+D:\cstpsd\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\PSDMODULE.pdb
+D:\cstpsd\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\BouncyCastle.Cryptography.dll
+D:\cstpsd\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Confluent.Kafka.dll
+D:\cstpsd\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Google.Api.CommonProtos.dll
+D:\cstpsd\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Google.Api.Gax.dll
+D:\cstpsd\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Google.Api.Gax.Grpc.dll
+D:\cstpsd\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Google.Apis.dll
+D:\cstpsd\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Google.Apis.Auth.dll
+D:\cstpsd\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Google.Apis.Core.dll
+D:\cstpsd\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Google.Cloud.Iam.V1.dll
+D:\cstpsd\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Google.Cloud.PubSub.V1.dll
+D:\cstpsd\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Google.Protobuf.dll
+D:\cstpsd\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Grpc.Auth.dll
+D:\cstpsd\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Grpc.Core.Api.dll
+D:\cstpsd\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Grpc.Net.Client.dll
+D:\cstpsd\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Grpc.Net.Common.dll
+D:\cstpsd\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Humanizer.dll
+D:\cstpsd\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\itext.barcodes.dll
+D:\cstpsd\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\itext.bouncy-castle-connector.dll
+D:\cstpsd\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\itext.forms.dll
+D:\cstpsd\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\itext.io.dll
+D:\cstpsd\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\itext.kernel.dll
+D:\cstpsd\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\itext.layout.dll
+D:\cstpsd\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\itext.pdfa.dll
+D:\cstpsd\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\itext.pdfua.dll
+D:\cstpsd\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\itext.sign.dll
+D:\cstpsd\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\itext.styledxmlparser.dll
+D:\cstpsd\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\itext.svg.dll
+D:\cstpsd\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\itext.bouncy-castle-adapter.dll
+D:\cstpsd\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\bc-fips-1.0.2.dll
+D:\cstpsd\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\bcpkix-fips-1.0.2.dll
+D:\cstpsd\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\itext.bouncy-castle-fips-adapter.dll
+D:\cstpsd\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\itext.commons.dll
+D:\cstpsd\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\itext.licensing.base.dll
+D:\cstpsd\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\ICU4N.dll
+D:\cstpsd\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\J2N.dll
+D:\cstpsd\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\itext.typography.dll
+D:\cstpsd\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\itext.html2pdf.dll
+D:\cstpsd\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\System.Net.Http.Formatting.dll
+D:\cstpsd\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\System.Web.Http.dll
+D:\cstpsd\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.Bcl.AsyncInterfaces.dll
+D:\cstpsd\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.DotNet.PlatformAbstractions.dll
+D:\cstpsd\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.EntityFrameworkCore.dll
+D:\cstpsd\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\cstpsd\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.EntityFrameworkCore.Design.dll
+D:\cstpsd\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\cstpsd\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.Extensions.Caching.Memory.dll
+D:\cstpsd\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.Extensions.DependencyInjection.dll
+D:\cstpsd\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.Extensions.DependencyModel.dll
+D:\cstpsd\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.Identity.Client.dll
+D:\cstpsd\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.IdentityModel.Abstractions.dll
+D:\cstpsd\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\cstpsd\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.IdentityModel.Logging.dll
+D:\cstpsd\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.IdentityModel.Tokens.dll
+D:\cstpsd\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.OpenApi.dll
+D:\cstpsd\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.TeamFoundation.DistributedTask.Common.Contracts.dll
+D:\cstpsd\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\MS.TF.Pipelines.WebApi.NetStandard.dll
+D:\cstpsd\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.Azure.DevOps.Comments.WebApi.dll
+D:\cstpsd\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.Azure.Pipelines.WebApi.dll
+D:\cstpsd\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.TeamFoundation.Build2.WebApi.dll
+D:\cstpsd\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.TeamFoundation.Core.WebApi.dll
+D:\cstpsd\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.TeamFoundation.Dashboards.WebApi.dll
+D:\cstpsd\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.TeamFoundation.Policy.WebApi.dll
+D:\cstpsd\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.TeamFoundation.SourceControl.WebApi.dll
+D:\cstpsd\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.TeamFoundation.Test.WebApi.dll
+D:\cstpsd\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.TeamFoundation.TestManagement.WebApi.dll
+D:\cstpsd\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.TeamFoundation.Wiki.WebApi.dll
+D:\cstpsd\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.TeamFoundation.Work.WebApi.dll
+D:\cstpsd\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.TeamFoundation.WorkItemTracking.Process.WebApi.dll
+D:\cstpsd\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.TeamFoundation.WorkItemTracking.WebApi.dll
+D:\cstpsd\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.VisualStudio.Services.TestManagement.TestPlanning.WebApi.dll
+D:\cstpsd\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.VisualStudio.Services.TestResults.WebApi.dll
+D:\cstpsd\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.TeamFoundation.Common.dll
+D:\cstpsd\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.VisualStudio.Services.Common.dll
+D:\cstpsd\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.VisualStudio.Services.WebApi.dll
+D:\cstpsd\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Microsoft.VisualStudio.Services.Client.Interactive.dll
+D:\cstpsd\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Newtonsoft.Json.dll
+D:\cstpsd\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Newtonsoft.Json.Bson.dll
+D:\cstpsd\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Npgsql.dll
+D:\cstpsd\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Npgsql.EntityFrameworkCore.PostgreSQL.dll
+D:\cstpsd\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Pipelines.Sockets.Unofficial.dll
+D:\cstpsd\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\StackExchange.Redis.dll
+D:\cstpsd\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Swashbuckle.AspNetCore.Swagger.dll
+D:\cstpsd\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\cstpsd\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+D:\cstpsd\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\System.CodeDom.dll
+D:\cstpsd\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\System.Configuration.ConfigurationManager.dll
+D:\cstpsd\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\System.Data.SqlClient.dll
+D:\cstpsd\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\System.Diagnostics.DiagnosticSource.dll
+D:\cstpsd\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\System.IdentityModel.Tokens.Jwt.dll
+D:\cstpsd\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\System.Management.dll
+D:\cstpsd\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\System.Security.Cryptography.ProtectedData.dll
+D:\cstpsd\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\System.Text.Encodings.Web.dll
+D:\cstpsd\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\System.Text.Json.dll
+D:\cstpsd\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\System.Xml.XPath.XmlDocument.dll
+D:\cstpsd\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\VaultSharp.dll
+D:\cstpsd\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\linux-arm64\native\librdkafka.so
+D:\cstpsd\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\linux-x64\native\alpine-librdkafka.so
+D:\cstpsd\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\linux-x64\native\centos8-librdkafka.so
+D:\cstpsd\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\linux-x64\native\librdkafka.so
+D:\cstpsd\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\osx-arm64\native\librdkafka.dylib
+D:\cstpsd\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\osx-x64\native\librdkafka.dylib
+D:\cstpsd\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\win-x64\native\libcrypto-3-x64.dll
+D:\cstpsd\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\win-x64\native\libcurl.dll
+D:\cstpsd\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\win-x64\native\librdkafka.dll
+D:\cstpsd\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\win-x64\native\librdkafkacpp.dll
+D:\cstpsd\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\win-x64\native\libssl-3-x64.dll
+D:\cstpsd\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\win-x64\native\msvcp140.dll
+D:\cstpsd\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\win-x64\native\vcruntime140.dll
+D:\cstpsd\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\win-x64\native\zlib1.dll
+D:\cstpsd\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\win-x64\native\zstd.dll
+D:\cstpsd\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\win-x86\native\libcrypto-3.dll
+D:\cstpsd\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\win-x86\native\libcurl.dll
+D:\cstpsd\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\win-x86\native\librdkafka.dll
+D:\cstpsd\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\win-x86\native\librdkafkacpp.dll
+D:\cstpsd\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\win-x86\native\libssl-3.dll
+D:\cstpsd\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\win-x86\native\msvcp140.dll
+D:\cstpsd\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\win-x86\native\vcruntime140.dll
+D:\cstpsd\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\win-x86\native\zlib1.dll
+D:\cstpsd\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\win-x86\native\zstd.dll
+D:\cstpsd\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\win-arm64\native\sni.dll
+D:\cstpsd\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\win-x64\native\sni.dll
+D:\cstpsd\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\win-x86\native\sni.dll
+D:\cstpsd\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\unix\lib\netcoreapp2.1\System.Data.SqlClient.dll
+D:\cstpsd\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\win\lib\netcoreapp2.1\System.Data.SqlClient.dll
+D:\cstpsd\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\win\lib\net6.0\System.Management.dll
+D:\cstpsd\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\runtimes\browser\lib\net6.0\System.Text.Encodings.Web.dll
+D:\cstpsd\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\IMPSHelper.dll
+D:\cstpsd\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\MACOM.Contracts.dll
+D:\cstpsd\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\MACOM.GCPPubSubClient.dll
+D:\cstpsd\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\MACOM.Hosting.dll
+D:\cstpsd\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\MACOM.Integrations.dll
+D:\cstpsd\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\MACOM.Monitoring.dll
+D:\cstpsd\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\MACOM.SDK.dll
+D:\cstpsd\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\MACOM.SDK.Toolkit.dll
+D:\cstpsd\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Macom.Vault.Lib.dll
+D:\cstpsd\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\RedisCacheDemo.dll
+D:\cstpsd\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\TokenManager.dll
+D:\cstpsd\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\Macom.Vault.Lib.pdb
+D:\cstpsd\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\RedisCacheDemo.pdb
+D:\cstpsd\maben_psd\PSDMODULE\PSDMODULE\bin\Debug\net6.0\TokenManager.pdb
+D:\cstpsd\maben_psd\PSDMODULE\PSDMODULE\obj\Debug\net6.0\PSDMODULE.csproj.AssemblyReference.cache
+D:\cstpsd\maben_psd\PSDMODULE\PSDMODULE\obj\Debug\net6.0\PSDMODULE.GeneratedMSBuildEditorConfig.editorconfig
+D:\cstpsd\maben_psd\PSDMODULE\PSDMODULE\obj\Debug\net6.0\PSDMODULE.AssemblyInfoInputs.cache
+D:\cstpsd\maben_psd\PSDMODULE\PSDMODULE\obj\Debug\net6.0\PSDMODULE.AssemblyInfo.cs
+D:\cstpsd\maben_psd\PSDMODULE\PSDMODULE\obj\Debug\net6.0\PSDMODULE.csproj.CoreCompileInputs.cache
+D:\cstpsd\maben_psd\PSDMODULE\PSDMODULE\obj\Debug\net6.0\PSDMODULE.MvcApplicationPartsAssemblyInfo.cs
+D:\cstpsd\maben_psd\PSDMODULE\PSDMODULE\obj\Debug\net6.0\PSDMODULE.MvcApplicationPartsAssemblyInfo.cache
+D:\cstpsd\maben_psd\PSDMODULE\PSDMODULE\obj\Debug\net6.0\staticwebassets.build.json
+D:\cstpsd\maben_psd\PSDMODULE\PSDMODULE\obj\Debug\net6.0\staticwebassets.development.json
+D:\cstpsd\maben_psd\PSDMODULE\PSDMODULE\obj\Debug\net6.0\staticwebassets\msbuild.PSDMODULE.Microsoft.AspNetCore.StaticWebAssets.props
+D:\cstpsd\maben_psd\PSDMODULE\PSDMODULE\obj\Debug\net6.0\staticwebassets\msbuild.build.PSDMODULE.props
+D:\cstpsd\maben_psd\PSDMODULE\PSDMODULE\obj\Debug\net6.0\staticwebassets\msbuild.buildMultiTargeting.PSDMODULE.props
+D:\cstpsd\maben_psd\PSDMODULE\PSDMODULE\obj\Debug\net6.0\staticwebassets\msbuild.buildTransitive.PSDMODULE.props
+D:\cstpsd\maben_psd\PSDMODULE\PSDMODULE\obj\Debug\net6.0\staticwebassets.pack.json
+D:\cstpsd\maben_psd\PSDMODULE\PSDMODULE\obj\Debug\net6.0\scopedcss\bundle\PSDMODULE.styles.css
+D:\cstpsd\maben_psd\PSDMODULE\PSDMODULE\obj\Debug\net6.0\PSDMODULE.csproj.Up2Date
+D:\cstpsd\maben_psd\PSDMODULE\PSDMODULE\obj\Debug\net6.0\PSDMODULE.dll
+D:\cstpsd\maben_psd\PSDMODULE\PSDMODULE\obj\Debug\net6.0\refint\PSDMODULE.dll
+D:\cstpsd\maben_psd\PSDMODULE\PSDMODULE\obj\Debug\net6.0\PSDMODULE.pdb
+D:\cstpsd\maben_psd\PSDMODULE\PSDMODULE\obj\Debug\net6.0\PSDMODULE.genruntimeconfig.cache
+D:\cstpsd\maben_psd\PSDMODULE\PSDMODULE\obj\Debug\net6.0\ref\PSDMODULE.dll
